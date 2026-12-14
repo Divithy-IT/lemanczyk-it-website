@@ -1,0 +1,1358 @@
+{
+  "O mnie": [
+    "About me",
+    "Über mich"
+  ],
+  "Usługi": [
+    "Services",
+    "Leistungen"
+  ],
+  "Aplikacje i strony internetowe": [
+    "Web applications and websites",
+    "Webanwendungen und Websites"
+  ],
+  "Tworzę strony i aplikacje webowe oraz rozwijam istniejące projekty — od pojedynczego widoku po funkcjonalność łączącą frontend, backend i dane.": [
+    "I build websites and web applications and develop existing projects, from a single view to features connecting the frontend, backend and data.",
+    "Ich entwickle Websites und Webanwendungen und erweitere bestehende Projekte – von einer einzelnen Ansicht bis zu Funktionen, die Frontend, Backend und Daten verbinden."
+  ],
+  "interfejsy w React i TypeScript": [
+    "React and TypeScript interfaces",
+    "Oberflächen mit React und TypeScript"
+  ],
+  "strony i aplikacje w PHP oraz Laravelu": [
+    "PHP and Laravel websites and applications",
+    "Websites und Anwendungen mit PHP und Laravel"
+  ],
+  "formularze, konta użytkowników i funkcje aplikacji": [
+    "forms, user accounts and application features",
+    "Formulare, Benutzerkonten und Anwendungsfunktionen"
+  ],
+  "prywatne udostępnianie plików i odtwarzanie wideo": [
+    "private file sharing and video playback",
+    "Private Dateifreigabe und Videowiedergabe"
+  ],
+  "naprawa błędów, rozbudowa i poprawa wydajności": [
+    "bug fixes, new features and performance improvements",
+    "Fehlerbehebung, Erweiterungen und Leistungsoptimierung"
+  ],
+  "Możesz zlecić konkretną funkcję lub włączyć mnie do dalszego rozwoju projektu.": [
+    "You can commission a specific feature or bring me into the ongoing development of your project.",
+    "Sie können mich mit einer konkreten Funktion beauftragen oder in die Weiterentwicklung Ihres Projekts einbinden."
+  ],
+  "Panele administracyjne i CMS": [
+    "Admin panels and CMS",
+    "Administrationsoberflächen und CMS"
+  ],
+  "Buduję narzędzia do zarządzania treścią, realizacjami i danymi. Dbam o czytelny interfejs oraz dostęp odpowiedni do roli użytkownika.": [
+    "I build tools for managing content, projects and data, with clear interfaces and access tailored to each user's role.",
+    "Ich entwickle Werkzeuge zur Verwaltung von Inhalten, Projekten und Daten – mit übersichtlichen Oberflächen und rollenbasiertem Zugriff."
+  ],
+  "panele w Laravelu i Filamencie": [
+    "Laravel and Filament admin panels",
+    "Administrationsoberflächen mit Laravel und Filament"
+  ],
+  "edycja treści, zdjęć, galerii i kolejności realizacji": [
+    "editing content, photos, galleries and project order",
+    "Bearbeitung von Inhalten, Fotos, Galerien und Projektreihenfolgen"
+  ],
+  "dashboardy, konta, role i uprawnienia": [
+    "dashboards, accounts, roles and permissions",
+    "Dashboards, Konten, Rollen und Berechtigungen"
+  ],
+  "panele stanu procesów i potwierdzonych danych z API": [
+    "dashboards for process status and verified API data",
+    "Dashboards für Prozessstatus und bestätigte API-Daten"
+  ],
+  "przetwarzanie zdjęć i zadania wykonywane w kolejce": [
+    "image processing and queued jobs",
+    "Bildverarbeitung und Warteschlangenaufgaben"
+  ],
+  "Zespół może samodzielnie zarządzać treścią i codziennymi operacjami w jednym miejscu.": [
+    "Your team can manage content and daily operations independently in one place.",
+    "Ihr Team kann Inhalte und tägliche Abläufe selbstständig an einem Ort verwalten."
+  ],
+  "Automatyzacja procesów": [
+    "Process automation",
+    "Prozessautomatisierung"
+  ],
+  "Piszę narzędzia w Pythonie i Bashu, które porządkują powtarzalne zadania: pliki, raporty, przetwarzanie materiałów i harmonogramy.": [
+    "I write Python and Bash tools that organise repetitive work: files, reports, media processing and schedules.",
+    "Ich schreibe Werkzeuge in Python und Bash für wiederkehrende Aufgaben: Dateien, Berichte, Medienverarbeitung und Zeitpläne."
+  ],
+  "przetwarzanie plików, import i eksport danych": [
+    "file processing, data import and export",
+    "Dateiverarbeitung, Datenimport und Datenexport"
+  ],
+  "skrypty, raporty i zadania cykliczne": [
+    "scripts, reports and scheduled jobs",
+    "Skripte, Berichte und zeitgesteuerte Aufgaben"
+  ],
+  "obróbka wideo z FFmpeg i analiza obrazu z OpenCV": [
+    "video processing with FFmpeg and image analysis with OpenCV",
+    "Videoverarbeitung mit FFmpeg und Bildanalyse mit OpenCV"
+  ],
+  "narzędzia do przygotowania materiałów i publikacji przez API": [
+    "tools for preparing content and publishing through APIs",
+    "Werkzeuge zur Medienaufbereitung und Veröffentlichung über APIs"
+  ],
+  "Powtarzalne czynności mają jeden opisany przebieg, który można uruchamiać i rozwijać.": [
+    "Repetitive tasks become a documented workflow that can be run and extended.",
+    "Wiederkehrende Aufgaben erhalten einen dokumentierten Ablauf, der ausgeführt und erweitert werden kann."
+  ],
+  "Integracje API": [
+    "API integrations",
+    "API-Integrationen"
+  ],
+  "Łączę aplikacje z innymi usługami i rozwijam API. Uwzględniam autoryzację, limity, błędy oraz spójność przesyłanych danych.": [
+    "I connect applications to external services and develop APIs, accounting for authentication, limits, errors and data consistency.",
+    "Ich verbinde Anwendungen mit externen Diensten und entwickle APIs. Dabei berücksichtige ich Authentifizierung, Limits, Fehler und Datenkonsistenz."
+  ],
+  "backend i endpointy w Pythonie oraz FastAPI": [
+    "Python and FastAPI backends and endpoints",
+    "Backends und Endpunkte mit Python und FastAPI"
+  ],
+  "YouTube Data API, OAuth 2.0 i integracje Steam": [
+    "YouTube Data API, OAuth 2.0 and Steam integrations",
+    "YouTube Data API, OAuth 2.0 und Steam-Integrationen"
+  ],
+  "integracje Twitch i logowanie w przeglądarce użytkownika": [
+    "Twitch integrations and login in the user's browser",
+    "Twitch-Integrationen und Anmeldung im Browser des Benutzers"
+  ],
+  "synchronizacja danych, obsługa błędów i diagnostyka": [
+    "data synchronisation, error handling and diagnostics",
+    "Datensynchronisation, Fehlerbehandlung und Diagnose"
+  ],
+  "Integracja ma jasno określony zakres oraz obsługę sytuacji, gdy usługa zewnętrzna nie odpowiada.": [
+    "Each integration has a defined scope and handles situations where the external service is unavailable.",
+    "Jede Integration hat einen klaren Umfang und berücksichtigt die Nichterreichbarkeit externer Dienste."
+  ],
+  "Linux, VPS i utrzymanie": [
+    "Linux, VPS and maintenance",
+    "Linux, VPS und Wartung"
+  ],
+  "Pomagam uruchamiać aplikacje na Linuxie i usprawniać ich utrzymanie. Łączę pracę nad kodem z wdrożeniami, monitoringiem i kopiami zapasowymi.": [
+    "I help deploy applications on Linux and improve their maintenance, connecting code development with deployment, monitoring and backups.",
+    "Ich unterstütze die Bereitstellung von Anwendungen unter Linux und verbessere deren Wartung. Dabei verbinde ich die Entwicklung mit Deployment, Monitoring und Backups."
+  ],
+  "Ubuntu Server, systemd, nginx i reverse proxy": [
+    "Ubuntu Server, systemd, nginx and reverse proxies",
+    "Ubuntu Server, systemd, nginx und Reverse-Proxys"
+  ],
+  "Git, GitHub, CI/CD i automatyzacja wdrożeń": [
+    "Git, GitHub, CI/CD and deployment automation",
+    "Git, GitHub, CI/CD und automatisierte Deployments"
+  ],
+  "Docker Compose, healthchecki i rollback po nieudanym wdrożeniu": [
+    "Docker Compose, health checks and rollback after failed deployments",
+    "Docker Compose, Zustandsprüfungen und Rollback nach fehlgeschlagenen Deployments"
+  ],
+  "backup, restore, retencja i testy integralności": [
+    "backups, restores, retention and integrity checks",
+    "Backups, Wiederherstellung, Aufbewahrung und Integritätsprüfungen"
+  ],
+  "monitoring, health-checki, watchdogi i diagnostyka": [
+    "monitoring, health checks, watchdogs and diagnostics",
+    "Monitoring, Zustandsprüfungen, Watchdogs und Diagnose"
+  ],
+  "Projekt ma powtarzalny sposób wdrażania, podgląd stanu usług i sprawdzony sposób odtwarzania danych.": [
+    "Your project gets a repeatable deployment process, service monitoring and a tested way to restore data.",
+    "Ihr Projekt erhält einen wiederholbaren Deployment-Prozess, einen Überblick über den Dienststatus und getestete Verfahren zur Datenwiederherstellung."
+  ],
+  "Rozwój sklepów internetowych": [
+    "E-commerce development",
+    "Weiterentwicklung von Onlineshops"
+  ],
+  "Od 2019 roku rozwijam i utrzymuję rozwiązania e-commerce. Wspieram istniejące sklepy w pracy nad funkcjami, integracjami, danymi i problemami technicznymi.": [
+    "I have developed and maintained e-commerce solutions since 2019. I support existing shops with features, integrations, data and technical issues.",
+    "Seit 2019 entwickle und betreue ich E-Commerce-Lösungen. Ich unterstütze bestehende Shops bei Funktionen, Integrationen, Daten und technischen Problemen."
+  ],
+  "rozbudowa funkcjonalności i poprawki w istniejącym kodzie": [
+    "new features and fixes in existing code",
+    "Funktionserweiterungen und Korrekturen im bestehenden Code"
+  ],
+  "diagnostyka błędów i optymalizacja": [
+    "troubleshooting and optimisation",
+    "Fehlerdiagnose und Optimierung"
+  ],
+  "integracje, dane i SQL": [
+    "integrations, data and SQL",
+    "Integrationen, Daten und SQL"
+  ],
+  "narzędzia administracyjne i automatyzacja obsługi": [
+    "administrative tools and operational automation",
+    "Verwaltungswerkzeuge und Automatisierung von Abläufen"
+  ],
+  "Możesz powierzyć mi pojedyncze zadanie albo regularny rozwój wybranego obszaru sklepu.": [
+    "You can assign me a single task or the ongoing development of a specific area of your shop.",
+    "Sie können mir eine einzelne Aufgabe oder die regelmäßige Weiterentwicklung eines Shopbereichs übertragen."
+  ],
+  "Serwery gier i narzędzia dedykowane": [
+    "Game servers and custom tools",
+    "Spieleserver und individuelle Werkzeuge"
+  ],
+  "Rozwijam własną platformę do zarządzania serwerami gier. Łączę w niej panel, API, uprawnienia, statystyki oraz administrację usługami Linux.": [
+    "I develop my own game-server management platform, combining a dashboard, APIs, permissions, statistics and Linux service administration.",
+    "Ich entwickle eine eigene Plattform zur Verwaltung von Spieleservern. Sie verbindet ein Dashboard, APIs, Berechtigungen, Statistiken und die Administration von Linux-Diensten."
+  ],
+  "publiczne statusy i panele administracyjne": [
+    "public status pages and admin panels",
+    "Öffentliche Statusseiten und Administrationsoberflächen"
+  ],
+  "izolowane agenty dla każdej gry i kontrola usług systemd": [
+    "isolated agents for each game and systemd service control",
+    "Isolierte Agenten je Spiel und Steuerung von systemd-Diensten"
+  ],
+  "monitoring, aktualizacje, backup i sprawdzony restore": [
+    "monitoring, updates, backups and tested restores",
+    "Monitoring, Updates, Backups und getestete Wiederherstellung"
+  ],
+  "Ten projekt pokazuje mój sposób pracy z aplikacją, integracjami i jej zapleczem serwerowym.": [
+    "This project demonstrates how I work with applications, integrations and the infrastructure behind them.",
+    "Dieses Projekt zeigt meine Arbeit an Anwendungen, Integrationen und der zugehörigen Serverinfrastruktur."
+  ],
+  "LekkaForma — strona i CMS pracowni wnętrz": [
+    "LekkaForma — interior design website and CMS",
+    "LekkaForma – Website und CMS für ein Innenarchitekturbüro"
+  ],
+  "Projekt klienta · w trakcie realizacji": [
+    "Client project · in progress",
+    "Kundenprojekt · in Entwicklung"
+  ],
+  "Pracownia projektowania wnętrz potrzebuje strony prezentującej realizacje oraz panelu do samodzielnego zarządzania portfolio.": [
+    "An interior design studio needs a website to showcase its work and a dashboard to manage its portfolio independently.",
+    "Ein Innenarchitekturbüro benötigt eine Website zur Präsentation seiner Arbeiten und eine Oberfläche zur selbstständigen Portfolioverwaltung."
+  ],
+  "Rozwijam nowy serwis w Laravelu z panelem Filament. Powstał już responsywny interfejs PL/EN, moduł realizacji, galerie oraz edytowalne zajawki portfolio na stronie głównej.": [
+    "I am developing a new Laravel website with a Filament admin panel. A responsive Polish/English interface, project module, galleries and editable homepage portfolio previews are already implemented.",
+    "Ich entwickle einen neuen Laravel-Auftritt mit Filament-Administration. Eine responsive polnisch-englische Oberfläche, ein Projektmodul, Galerien und bearbeitbare Portfolio-Vorschauen auf der Startseite sind bereits umgesetzt."
+  ],
+  "Implementacja interfejsu według materiałów pracowni, modele danych, uprawnienia panelu, edycja i kolejność realizacji, publikacja wersji językowych oraz przetwarzanie zdjęć w kolejce.": [
+    "Interface implementation based on the studio's materials, data models, panel permissions, project editing and ordering, language-version publishing and queued image processing.",
+    "Umsetzung der Oberfläche nach den Materialien des Büros, Datenmodelle, Zugriffsrechte, Bearbeitung und Sortierung der Projekte, Veröffentlichung von Sprachversionen und Bildverarbeitung über Warteschlangen."
+  ],
+  "kolejki zadań": [
+    "job queues",
+    "Aufgabenwarteschlangen"
+  ],
+  "W wersji rozwijanej lokalnie działa zarządzanie portfolio, galeriami i miniaturami oraz optymalizacja zdjęć. Kolejne etapy obejmują pozostałe treści i przygotowanie wdrożenia.": [
+    "The local development version supports portfolio, gallery and thumbnail management and image optimisation. Further stages cover the remaining content and deployment preparation.",
+    "Die lokale Entwicklungsversion unterstützt die Verwaltung von Portfolio, Galerien und Vorschaubildern sowie die Bildoptimierung. Weitere Schritte umfassen die übrigen Inhalte und die Vorbereitung des Deployments."
+  ],
+  "Nowa wersja serwisu jest w trakcie realizacji; opis dotyczy już wykonanego zakresu prac.": [
+    "The new website is still in development; this description covers work already completed.",
+    "Die neue Website befindet sich in Entwicklung; die Beschreibung bezieht sich auf bereits umgesetzte Arbeiten."
+  ],
+  "Automatyzacja tworzenia i publikacji filmów": [
+    "Video production and publishing automation",
+    "Automatisierte Videoproduktion und Veröffentlichung"
+  ],
+  "Projekt własny · publiczne narzędzia": [
+    "Personal project · public tools",
+    "Eigenes Projekt · öffentliche Werkzeuge"
+  ],
+  "Analiza długich nagrań, przygotowanie filmów i Shortsów oraz publikacja na YouTube składają się z wielu powtarzalnych kroków.": [
+    "Analysing long recordings, preparing videos and Shorts, and publishing on YouTube involve many repetitive steps.",
+    "Die Analyse langer Aufnahmen, die Erstellung von Videos und Shorts und die Veröffentlichung auf YouTube bestehen aus vielen wiederkehrenden Schritten."
+  ],
+  "Highlight Lab analizuje nagrania i przygotowuje kompilacje oraz Shortsy. YouTube Publisher waliduje gotowe paczki, obsługuje metadane, miniatury, playlisty i harmonogram publikacji przez YouTube Data API.": [
+    "Highlight Lab analyses recordings and prepares compilations and Shorts. YouTube Publisher validates finished packages and handles metadata, thumbnails, playlists and publishing schedules through the YouTube Data API.",
+    "Highlight Lab analysiert Aufnahmen und erstellt Zusammenstellungen und Shorts. YouTube Publisher prüft fertige Pakete und verwaltet Metadaten, Vorschaubilder, Playlists und Veröffentlichungspläne über die YouTube Data API."
+  ],
+  "Projekt przepływu od plików źródłowych do publikacji, skrypty Python, przetwarzanie obrazu i dźwięku, integracja OAuth 2.0, obsługa harmonogramu, błędów i dokumentacja narzędzi.": [
+    "Workflow design from source files to publication, Python scripts, image and audio processing, OAuth 2.0 integration, scheduling, error handling and tool documentation.",
+    "Konzeption des Ablaufs von Quelldateien bis zur Veröffentlichung, Python-Skripte, Bild- und Tonverarbeitung, OAuth-2.0-Integration, Zeitplanung, Fehlerbehandlung und Dokumentation."
+  ],
+  "Dwa narzędzia łączą przygotowanie materiałów i publikację w uporządkowany proces. Publiczne repozytoria pozwalają sprawdzić kod i sposób uruchomienia.": [
+    "Two tools connect content preparation and publishing in an organised workflow. The public repositories make the code and setup instructions available for review.",
+    "Zwei Werkzeuge verbinden die Medienaufbereitung und Veröffentlichung zu einem strukturierten Ablauf. Die öffentlichen Repositories ermöglichen Einblick in Code und Einrichtung."
+  ],
+  "Na GitHubie udostępniam wybrane narzędzia i dokumentację; pełne środowisko robocze kanału pozostaje prywatne.": [
+    "I share selected tools and documentation on GitHub; the channel's full working environment remains private.",
+    "Auf GitHub veröffentliche ich ausgewählte Werkzeuge und Dokumentation; die vollständige Arbeitsumgebung des Kanals bleibt privat."
+  ],
+  "Kod Highlight Lab": [
+    "Highlight Lab source",
+    "Highlight-Lab-Quellcode"
+  ],
+  "Kod YouTube Publisher": [
+    "YouTube Publisher source",
+    "YouTube-Publisher-Quellcode"
+  ],
+  "Projekt własny · rozwijany": [
+    "Personal project · ongoing development",
+    "Eigenes Projekt · in Weiterentwicklung"
+  ],
+  "Zarządzanie kilkoma serwerami gier wymaga wspólnego panelu, kontroli dostępu i uporządkowanej obsługi operacji.": [
+    "Managing several game servers requires a shared dashboard, access control and organised operations.",
+    "Die Verwaltung mehrerer Spieleserver erfordert ein gemeinsames Dashboard, Zugriffskontrolle und strukturierte Abläufe."
+  ],
+  "Panel łączy publiczne statusy i widoki administracyjne dla CS 1.6, Left 4 Dead 2 oraz Minecrafta. Oddzielne agenty udostępniają API do obsługi usług, statystyk, map, dodatków i kopii zapasowych.": [
+    "The dashboard combines public status pages and admin views for CS 1.6, Left 4 Dead 2 and Minecraft. Separate agents expose APIs for services, statistics, maps, add-ons and backups.",
+    "Das Dashboard verbindet öffentliche Statusseiten und Verwaltungsansichten für CS 1.6, Left 4 Dead 2 und Minecraft. Separate Agenten stellen APIs für Dienste, Statistiken, Karten, Erweiterungen und Backups bereit."
+  ],
+  "Architektura, interfejs panelu, backend FastAPI, konta i role użytkowników, audyt operacji, dokumentacja API oraz wdrożenia, monitoring i testy odtwarzania danych.": [
+    "Architecture, dashboard interface, FastAPI backend, user accounts and roles, operation auditing, API documentation, deployments, monitoring and restore tests.",
+    "Architektur, Dashboard-Oberfläche, FastAPI-Backend, Benutzerkonten und Rollen, Protokollierung von Vorgängen, API-Dokumentation, Deployments, Monitoring und Wiederherstellungstests."
+  ],
+  "Publiczny serwis pokazuje stan gier, a panel administracyjny skupia ich obsługę. Podział na usługi i kontrolowane API pozwala rozwijać poszczególne części platformy.": [
+    "The public site shows game status, while the admin panel brings management together. Service separation and controlled APIs allow each part of the platform to evolve.",
+    "Der öffentliche Auftritt zeigt den Spielestatus, während die Administration die Verwaltung bündelt. Getrennte Dienste und kontrollierte APIs ermöglichen die Weiterentwicklung einzelner Plattformbereiche."
+  ],
+  "Własna realizacja techniczna rozwijana na prywatnej infrastrukturze — nie jest wdrożeniem klienta. Publiczne studium przypadku opisuje architekturę i zakres projektu.": [
+    "A personal technical project running on private infrastructure, rather than a client deployment. The public case study describes its architecture and scope.",
+    "Ein eigenes technisches Projekt auf privater Infrastruktur, kein Kundenauftrag. Die öffentliche Fallstudie beschreibt Architektur und Umfang."
+  ],
+  "Zobacz studium przypadku": [
+    "View case study",
+    "Fallstudie ansehen"
+  ],
+  "Twitch Drops v2 — integracja i panel na VPS": [
+    "Twitch Drops v2 — VPS integration and dashboard",
+    "Twitch Drops v2 – Integration und Dashboard auf einem VPS"
+  ],
+  "Projekt własny · integracja open source": [
+    "Personal project · open-source integration",
+    "Eigenes Projekt · Open-Source-Integration"
+  ],
+  "Proces działający na VPS wymagał logowania z przeglądarki właściciela, podglądu kampanii oraz kontroli rzeczywistego postępu i stanu usługi.": [
+    "A VPS process needed login from the owner's browser, campaign visibility and checks of actual progress and service health.",
+    "Ein Prozess auf einem VPS benötigte die Anmeldung im Browser des Betreibers, eine Kampagnenübersicht und die Prüfung des tatsächlichen Fortschritts und Dienststatus."
+  ],
+  "Zintegrowałem istniejący silnik TwitchDropsMiner z chronionym panelem webowym, autoryzacją Twitch i wdrożeniem Docker Compose. Panel pokazuje postęp potwierdzony przez Twitch, bez szacunkowego dopisywania minut.": [
+    "I integrated the existing TwitchDropsMiner engine with a protected web dashboard, Twitch authentication and a Docker Compose deployment. The dashboard shows progress confirmed by Twitch, without adding estimated minutes.",
+    "Ich habe die bestehende TwitchDropsMiner-Engine mit einem geschützten Webdashboard, Twitch-Authentifizierung und einem Docker-Compose-Deployment verbunden. Das Dashboard zeigt von Twitch bestätigten Fortschritt, ohne geschätzte Minuten hinzuzurechnen."
+  ],
+  "Integracja i lokalne zmiany: logowanie OAuth, wybór kwalifikujących się transmisji, obsługa segmentów streamu, diagnostyka postępu, healthchecki, ograniczony watchdog oraz CI/CD z kopią stanu i rollbackiem.": [
+    "Integration and local changes: OAuth login, eligible-stream selection, stream-segment handling, progress diagnostics, health checks, a rate-limited watchdog and CI/CD with state backup and rollback.",
+    "Integration und lokale Anpassungen: OAuth-Anmeldung, Auswahl berechtigter Streams, Verarbeitung von Streamsegmenten, Fortschrittsdiagnose, Zustandsprüfungen, ein begrenzter Watchdog und CI/CD mit Zustandssicherung und Rollback."
+  ],
+  "Proces działa niezależnie od otwartej strony. Chroniony panel udostępnia stan usługi i kampanii, a testy obejmują wybór transmisji, logowanie i aktualność danych.": [
+    "The process runs independently of the open page. The protected dashboard exposes service and campaign status; tests cover stream selection, login and data freshness.",
+    "Der Prozess läuft unabhängig von der geöffneten Website. Das geschützte Dashboard zeigt Dienst- und Kampagnenstatus; Tests prüfen Streamauswahl, Anmeldung und Aktualität der Daten."
+  ],
+  "Rozwiązanie bazuje na Davixk/TwitchDropsMiner i DevilXD/TwitchDropsMiner. Mój zakres obejmuje integrację, lokalne rozszerzenia i utrzymanie. Działanie zależy od Twitcha i ważności sesji; panel wymaga autoryzacji.": [
+    "Based on Davixk/TwitchDropsMiner and DevilXD/TwitchDropsMiner. My work covers integration, local extensions and maintenance. Operation depends on Twitch and session validity; dashboard access requires authentication.",
+    "Das Projekt basiert auf Davixk/TwitchDropsMiner und DevilXD/TwitchDropsMiner. Meine Arbeit umfasst Integration, lokale Erweiterungen und Wartung. Der Betrieb hängt von Twitch und der Gültigkeit der Sitzung ab; der Dashboard-Zugriff erfordert eine Authentifizierung."
+  ],
+  "Prywatny transfer plików i odtwarzacz wideo": [
+    "Private file transfer and video player",
+    "Privater Dateitransfer und Videoplayer"
+  ],
+  "Projekt własny · wdrożony moduł": [
+    "Personal project · deployed module",
+    "Eigenes Projekt · bereitgestelltes Modul"
+  ],
+  "Duże pliki i filmy trzeba udostępniać z kontrolą dostępu, możliwością wznowienia przesyłania oraz ograniczonym zużyciem pamięci i zasobów VPS.": [
+    "Large files and videos need access-controlled sharing, resumable uploads and bounded use of VPS memory and resources.",
+    "Große Dateien und Videos benötigen eine Freigabe mit Zugriffskontrolle, fortsetzbare Uploads und eine begrenzte Nutzung von Arbeitsspeicher und VPS-Ressourcen."
+  ],
+  "Moduł Python i JavaScript obsługuje przesyłanie w częściach, pobieranie oraz odtwarzanie wideo. Pliki są chronione logowaniem; właściciel może jawnie udostępnić wybrane materiały bez logowania.": [
+    "A Python and JavaScript module handles chunked uploads, downloads and video playback. Files require login; the owner can explicitly share selected content without login.",
+    "Ein Python- und JavaScript-Modul unterstützt Uploads in Teilen, Downloads und Videowiedergabe. Dateien sind durch Anmeldung geschützt; der Betreiber kann ausgewählte Inhalte ausdrücklich ohne Anmeldung freigeben."
+  ],
+  "Backend transferu, sesje i kontrola dostępu, wznawianie przesyłania, odtwarzacz, limity równoległych operacji, liczniki aktywnych połączeń oraz testy API i przeglądarki.": [
+    "Transfer backend, sessions and access control, resumable uploads, video player, concurrency limits, active-connection counters and API and browser tests.",
+    "Transfer-Backend, Sitzungen und Zugriffskontrolle, fortsetzbare Uploads, Videoplayer, Begrenzung paralleler Vorgänge, Zähler aktiver Verbindungen sowie API- und Browsertests."
+  ],
+  "Transfer dużych plików i oglądanie filmów mają oddzielne limity. Użytkownik otrzymuje czytelny komunikat przy zajętych miejscach, a materiały pozostają poza publiczną częścią strony.": [
+    "Large-file transfers and video playback have separate limits. Users receive a clear message when capacity is reached, and files stay outside the public website.",
+    "Große Dateitransfers und Videowiedergabe haben getrennte Limits. Bei ausgeschöpfter Kapazität erhalten Benutzer eine verständliche Meldung; die Dateien bleiben außerhalb des öffentlichen Webauftritts."
+  ],
+  "Kod modułu znajduje się w katalogu transfer repozytorium strony. Prywatne pliki, sesje i konfiguracja udostępniania nie są publikowane.": [
+    "Module source is in the website repository's transfer directory. Private files, sessions and sharing configuration are not published.",
+    "Der Modulcode liegt im Verzeichnis transfer des Website-Repositories. Private Dateien, Sitzungen und Freigabekonfiguration werden nicht veröffentlicht."
+  ],
+  "Strona firmowa Lemanczyk-IT": [
+    "Lemanczyk-IT company website",
+    "Lemanczyk-IT-Unternehmenswebsite"
+  ],
+  "Projekt własny": [
+    "Personal project",
+    "Eigenes Projekt"
+  ],
+  "Strona ma czytelnie przedstawiać doświadczenie, projekty i możliwość dodatkowej współpracy programistycznej.": [
+    "The website clearly presents my experience, projects and availability for additional development work.",
+    "Die Website stellt meine Erfahrung, Projekte und Verfügbarkeit für zusätzliche Entwicklungsaufträge übersichtlich dar."
+  ],
+  "Serwis React i TypeScript z pełnym HTML generowanym podczas buildu, osobnymi podstronami, portfolio oraz formularzem kontaktowym w PHP.": [
+    "A React and TypeScript website with full HTML generated at build time, separate pages, a portfolio and a PHP contact form.",
+    "Eine React- und TypeScript-Website mit vollständigem HTML aus dem Build, separaten Unterseiten, Portfolio und PHP-Kontaktformular."
+  ],
+  "Treść i interfejs, generowanie HTML i hydratacja React, metadane SEO, zabezpieczenia formularza, testy oraz automatyczne wdrożenia na własnym VPS.": [
+    "Content and interface, HTML generation and React hydration, SEO metadata, contact-form security, tests and automated deployments on my VPS.",
+    "Inhalte und Oberfläche, HTML-Generierung und React-Hydration, SEO-Metadaten, Formularsicherheit, Tests und automatisierte Deployments auf meinem VPS."
+  ],
+  "Treść i nawigacja są dostępne również bez JavaScriptu. CI sprawdza stronę i formularz, a wdrożenia korzystają z osobnych wydań umożliwiających powrót do poprzedniej wersji.": [
+    "Content and navigation are available without JavaScript. CI checks the website and form, while separate deployment releases allow a return to the previous version.",
+    "Inhalte und Navigation sind auch ohne JavaScript verfügbar. CI prüft Website und Formular; separate Deployment-Versionen ermöglichen die Rückkehr zur vorherigen Version."
+  ],
+  "Programista Full Stack Bydgoszcz | Michał Lemanczyk": [
+    "Full Stack Developer in Poland · B2B | Michał Lemanczyk",
+    "Full-Stack-Entwickler aus Polen · B2B | Michał Lemanczyk"
+  ],
+  "Programista Full Stack z Bydgoszczy. Jednorazowe wsparcie i długoterminowa współpraca B2B: aplikacje, e-commerce, API i automatyzacje. Doświadczenie od 2019 r.": [
+    "Full Stack developer based in Bydgoszcz, Poland. One-off tasks and ongoing B2B support: web applications, e-commerce, APIs and automation. Experience since 2019.",
+    "Full-Stack-Entwickler aus Bydgoszcz, Polen. Einzelaufträge und laufende B2B-Zusammenarbeit: Webanwendungen, E-Commerce, APIs und Automatisierung. Erfahrung seit 2019."
+  ],
+  "Michał Lemanczyk – programista Full Stack z Bydgoszczy": [
+    "Michał Lemanczyk – Full Stack developer in Poland",
+    "Michał Lemanczyk – Full-Stack-Entwickler aus Polen"
+  ],
+  "Od 2019 roku rozwijam mdd.pl i rozwiązania e-commerce. Tworzę aplikacje, CMS, integracje API i automatyzacje. Przyjmuję dodatkowe projekty B2B.": [
+    "Developing mdd.pl and e-commerce solutions since 2019. Web applications, CMS, API integrations and automation. Available for additional B2B projects.",
+    "Seit 2019 entwickle ich mdd.pl und E-Commerce-Lösungen. Webanwendungen, CMS, API-Integrationen und Automatisierung. Verfügbar für zusätzliche B2B-Projekte."
+  ],
+  "Usługi i współpraca B2B – programista Full Stack | Lemanczyk-IT": [
+    "Development Services & B2B Cooperation | Lemanczyk-IT",
+    "Entwicklungsleistungen und B2B-Zusammenarbeit | Lemanczyk-IT"
+  ],
+  "Jednorazowe wsparcie lub długoterminowy rozwój projektu po kilka godzin dziennie. Aplikacje, CMS, e-commerce, integracje API, automatyzacje i Linux.": [
+    "One-off support or ongoing development for a few hours a day. Web applications, CMS, e-commerce, API integrations, automation and Linux.",
+    "Einzelaufträge oder laufende Entwicklung für einige Stunden täglich. Webanwendungen, CMS, E-Commerce, API-Integrationen, Automatisierung und Linux."
+  ],
+  "Portfolio – Laravel, aplikacje i automatyzacje | Lemanczyk-IT": [
+    "Portfolio – Laravel, Python & Web Applications | Lemanczyk-IT",
+    "Portfolio – Laravel, Python und Webanwendungen | Lemanczyk-IT"
+  ],
+  "Projekty Laravel, Python i FastAPI: CMS, automatyzacja wideo, Twitch Drops v2 oraz prywatny transfer plików. Zobacz zakres prac i publiczny kod.": [
+    "Laravel, Python and FastAPI projects: CMS, video automation, Twitch Drops v2 and private file transfer. Explore my work and public source code.",
+    "Laravel-, Python- und FastAPI-Projekte: CMS, Videoautomatisierung, Twitch Drops v2 und privater Dateitransfer. Arbeitsumfang und öffentlichen Code ansehen."
+  ],
+  "Technologie – React, Laravel, Python i API | Lemanczyk-IT": [
+    "Technologies – React, Laravel, Python & APIs | Lemanczyk-IT",
+    "Technologien – React, Laravel, Python und APIs | Lemanczyk-IT"
+  ],
+  "Warsztat z moich projektów: React, TypeScript, PHP, Laravel, Filament, Python, FastAPI, FFmpeg, SQL, Linux i CI/CD. Przykłady w portfolio i na GitHubie.": [
+    "Tools from my projects: React, TypeScript, PHP, Laravel, Filament, Python, FastAPI, FFmpeg, SQL, Linux and CI/CD. Examples in my portfolio and on GitHub.",
+    "Technologien aus meinen Projekten: React, TypeScript, PHP, Laravel, Filament, Python, FastAPI, FFmpeg, SQL, Linux und CI/CD. Beispiele im Portfolio und auf GitHub."
+  ],
+  "Kontakt – współpraca B2B z programistą | Lemanczyk-IT": [
+    "Contact – B2B Development Cooperation | Lemanczyk-IT",
+    "Kontakt – B2B-Zusammenarbeit mit einem Entwickler | Lemanczyk-IT"
+  ],
+  "Porozmawiajmy o jednorazowym zadaniu lub stałym wsparciu projektu. Programista Full Stack z Bydgoszczy, dostępny po kilka godzin dziennie poza pracą zawodową.": [
+    "Let's discuss a one-off task or ongoing project support. Full Stack developer in Bydgoszcz, Poland, available for a few hours daily alongside my main work.",
+    "Sprechen wir über einen Einzelauftrag oder laufende Projektunterstützung. Full-Stack-Entwickler aus Bydgoszcz, Polen, mit einigen Stunden täglich neben meiner Haupttätigkeit."
+  ],
+  "Polityka prywatności | Lemanczyk-IT": [
+    "Privacy Policy | Lemanczyk-IT",
+    "Datenschutzerklärung | Lemanczyk-IT"
+  ],
+  "Informacje o danych z formularza kontaktowego, serwerów gier, statystyk graczy, logów technicznych i narzędzi wspierających rozwój Lemanczyk-IT.": [
+    "Information about contact-form data, game servers, player statistics, technical logs and tools supporting Lemanczyk-IT development.",
+    "Informationen zu Kontaktformulardaten, Spieleservern, Spielerstatistiken, technischen Protokollen und Werkzeugen zur Weiterentwicklung von Lemanczyk-IT."
+  ],
+  "Programista Full Stack": [
+    "Full Stack Developer",
+    "Full-Stack-Entwickler"
+  ],
+  "Porozmawiajmy": [
+    "Let's talk",
+    "Sprechen wir darüber"
+  ],
+  "Potrzebujesz wsparcia przy jednym zadaniu lub na dłużej?": [
+    "Need help with one task or ongoing support?",
+    "Unterstützung bei einer Aufgabe oder auf Dauer gesucht?"
+  ],
+  "Opisz projekt i zakres pomocy. Ustalimy zadania, dostępność i sposób współpracy B2B.": [
+    "Describe your project and the support you need. We will agree on tasks, availability and how to work together on a B2B basis.",
+    "Beschreiben Sie Ihr Projekt und den gewünschten Umfang. Gemeinsam klären wir Aufgaben, Verfügbarkeit und die B2B-Zusammenarbeit."
+  ],
+  "Porozmawiajmy o projekcie": [
+    "Let's discuss your project",
+    "Über Ihr Projekt sprechen"
+  ],
+  "Zobacz realizacje": [
+    "View projects",
+    "Projekte ansehen"
+  ],
+  "Start": [
+    "Home",
+    "Startseite"
+  ],
+  "Michał Lemanczyk · współpraca B2B": [
+    "Michał Lemanczyk · B2B development",
+    "Michał Lemanczyk · B2B-Entwicklung"
+  ],
+  "Programista Full Stack z Bydgoszczy": [
+    "Full Stack developer based in Poland",
+    "Full-Stack-Entwickler aus Polen"
+  ],
+  "Pomagam firmom rozwijać aplikacje webowe i sklepy internetowe, integrować API oraz automatyzować procesy. Od 2019 roku pracuję nad rozwojem mdd.pl i rozwiązań e-commerce.": [
+    "I help businesses develop web applications and online shops, integrate APIs and automate processes. I have worked on mdd.pl and e-commerce solutions since 2019.",
+    "Ich unterstütze Unternehmen bei Webanwendungen und Onlineshops, API-Integrationen und der Automatisierung von Prozessen. Seit 2019 arbeite ich an mdd.pl und E-Commerce-Lösungen."
+  ],
+  "Przyjmuję jednorazowe zadania i długoterminową współpracę przy projektach. Mogę przeznaczyć na dodatkowe wsparcie po kilka godzin dziennie poza pracą zawodową.": [
+    "I take on one-off tasks and ongoing project work. I can dedicate a few hours a day to additional support alongside my main work.",
+    "Ich übernehme einzelne Aufgaben und die laufende Mitarbeit an Projekten. Für zusätzliche Unterstützung stehen mir neben meiner Haupttätigkeit einige Stunden täglich zur Verfügung."
+  ],
+  "Zobacz portfolio": [
+    "View portfolio",
+    "Portfolio ansehen"
+  ],
+  "Poznaj zasady współpracy": [
+    "How we can work together",
+    "So können wir zusammenarbeiten"
+  ],
+  "Aplikacje webowe": [
+    "Web applications",
+    "Webanwendungen"
+  ],
+  "Linux i VPS": [
+    "Linux and VPS",
+    "Linux und VPS"
+  ],
+  "Aplikacja webowa połączona z API, automatyzacją i serwerem Linux": [
+    "Web application connected to APIs, automation and a Linux server",
+    "Webanwendung mit APIs, Automatisierung und einem Linux-Server"
+  ],
+  "Jak mogę pomóc": [
+    "How I can help",
+    "Wie ich helfen kann"
+  ],
+  "Rozwój aplikacji, integracje i codzienne wsparcie projektu": [
+    "Application development, integrations and day-to-day project support",
+    "Anwendungsentwicklung, Integrationen und laufende Projektunterstützung"
+  ],
+  "Dowiedz się więcej": [
+    "Learn more",
+    "Mehr erfahren"
+  ],
+  "Wybrane projekty": [
+    "Selected projects",
+    "Ausgewählte Projekte"
+  ],
+  "Od pomysłu po działające wdrożenie": [
+    "From an idea to a working deployment",
+    "Von der Idee zur laufenden Anwendung"
+  ],
+  "Całe portfolio": [
+    "Full portfolio",
+    "Gesamtes Portfolio"
+  ],
+  "Zobacz opis": [
+    "View details",
+    "Beschreibung ansehen"
+  ],
+  "Jak wygląda współpraca?": [
+    "How does cooperation work?",
+    "Wie läuft die Zusammenarbeit ab?"
+  ],
+  "Od pojedynczego zadania po regularny rozwój projektu": [
+    "From a single task to ongoing development",
+    "Von einer einzelnen Aufgabe zur laufenden Entwicklung"
+  ],
+  "Ustalamy zakres, priorytety i czas, który mogę przeznaczyć na Twój projekt. Wstępna rozmowa i orientacyjna wycena są bezpłatne.": [
+    "We agree on scope, priorities and the time I can dedicate to your project. The initial conversation and an indicative quote are free.",
+    "Wir vereinbaren Umfang, Prioritäten und den zeitlichen Rahmen für Ihr Projekt. Das Erstgespräch und eine unverbindliche Kostenschätzung sind kostenlos."
+  ],
+  "Kontakt i poznanie potrzeb": [
+    "Contact and requirements",
+    "Kontakt und Bedarfsklärung"
+  ],
+  "Ustalenie zakresu": [
+    "Agreeing on scope",
+    "Umfang abstimmen"
+  ],
+  "Wycena i harmonogram": [
+    "Quote and schedule",
+    "Angebot und Zeitplan"
+  ],
+  "Testy i wdrożenie": [
+    "Testing and deployment",
+    "Tests und Deployment"
+  ],
+  "Dalsze wsparcie": [
+    "Ongoing support",
+    "Weitere Betreuung"
+  ],
+  "Michał Lemanczyk — programista Full Stack i właściciel Lemanczyk-IT": [
+    "Michał Lemanczyk — Full Stack developer and owner of Lemanczyk-IT",
+    "Michał Lemanczyk – Full-Stack-Entwickler und Inhaber von Lemanczyk-IT"
+  ],
+  "O mnie · Bydgoszcz": [
+    "About me · Bydgoszcz, Poland",
+    "Über mich · Bydgoszcz, Polen"
+  ],
+  "Tworzę aplikacje i dbam o ich techniczne zaplecze": [
+    "I build applications and maintain the infrastructure behind them",
+    "Ich entwickle Anwendungen und betreue ihre technische Infrastruktur"
+  ],
+  "Nazywam się Michał Lemanczyk i jestem programistą Full Stack z Bydgoszczy. Od 2019 roku pracuję nad rozwojem i utrzymaniem mdd.pl oraz rozwiązań e-commerce. W ramach Lemanczyk-IT podejmuję dodatkową współpracę B2B.": [
+    "My name is Michał Lemanczyk and I am a Full Stack developer based in Bydgoszcz, Poland. Since 2019, I have developed and maintained mdd.pl and e-commerce solutions. Through Lemanczyk-IT, I take on additional B2B projects.",
+    "Ich heiße Michał Lemanczyk und bin Full-Stack-Entwickler aus Bydgoszcz, Polen. Seit 2019 entwickle und betreue ich mdd.pl und E-Commerce-Lösungen. Über Lemanczyk-IT übernehme ich zusätzliche B2B-Projekte."
+  ],
+  "Łączę pracę nad interfejsem, backendem i danymi z wdrożeniem aplikacji. Rozwijam stronę i CMS LekkaForma w Laravelu, własną platformę FastAPI oraz narzędzia Python do przetwarzania wideo i publikacji przez API.": [
+    "I combine interface, backend and data work with application deployment. I develop the LekkaForma website and CMS in Laravel, my own FastAPI platform and Python tools for video processing and API publishing.",
+    "Ich verbinde die Arbeit an Oberfläche, Backend und Daten mit der Bereitstellung der Anwendung. Ich entwickle die Website und das CMS von LekkaForma in Laravel, meine eigene FastAPI-Plattform und Python-Werkzeuge zur Videoverarbeitung und Veröffentlichung über APIs."
+  ],
+  "Doświadczenie od 2019 roku": [
+    "Experience since 2019",
+    "Erfahrung seit 2019"
+  ],
+  "Full Stack, API i automatyzacje": [
+    "Full Stack, APIs and automation",
+    "Full Stack, APIs und Automatisierung"
+  ],
+  "Linux, VPS i wdrożenia": [
+    "Linux, VPS and deployments",
+    "Linux, VPS und Deployments"
+  ],
+  "Doświadczenie zawodowe": [
+    "Professional experience",
+    "Berufserfahrung"
+  ],
+  "Rozwój e-commerce od 2019 roku": [
+    "E-commerce development since 2019",
+    "E-Commerce-Entwicklung seit 2019"
+  ],
+  "Uczestniczę w rozwoju i utrzymaniu sklepów internetowych": [
+    "I contribute to the development and maintenance of the online shops",
+    "Ich wirke an der Entwicklung und Wartung der Onlineshops"
+  ],
+  "oraz": [
+    "and",
+    "und"
+  ],
+  ". Zajmuję się funkcjonalnościami, poprawkami, optymalizacją, integracjami, SQL i rozwiązywaniem problemów technicznych.": [
+    ". My work includes features, fixes, optimisation, integrations, SQL and technical troubleshooting.",
+    " mit. Meine Aufgaben umfassen Funktionen, Fehlerbehebung, Optimierung, Integrationen, SQL und die Lösung technischer Probleme."
+  ],
+  "Jednorazowe wsparcie lub stała współpraca": [
+    "One-off support or ongoing cooperation",
+    "Einmalige Unterstützung oder laufende Zusammenarbeit"
+  ],
+  "Mogę pomóc przy konkretnej poprawce, wdrożeniu funkcji albo dołączyć do regularnego rozwoju projektu. Na dodatkową współpracę przeznaczam po kilka godzin dziennie poza pracą zawodową. Zakres, priorytety i terminy ustalamy wspólnie.": [
+    "I can help with a specific fix, implement a feature or join ongoing project development. I dedicate a few hours a day to additional work alongside my main role. We agree on scope, priorities and deadlines together.",
+    "Ich kann bei einer konkreten Korrektur helfen, eine Funktion umsetzen oder an der regelmäßigen Weiterentwicklung mitarbeiten. Neben meiner Haupttätigkeit stehen mir dafür einige Stunden täglich zur Verfügung. Umfang, Prioritäten und Termine stimmen wir gemeinsam ab."
+  ],
+  "Zobacz możliwości współpracy B2B": [
+    "Explore B2B cooperation options",
+    "Möglichkeiten der B2B-Zusammenarbeit ansehen"
+  ],
+  "Jak pracuję": [
+    "How I work",
+    "So arbeite ich"
+  ],
+  "Technicznie rzetelnie, komunikacyjnie jasno": [
+    "Sound engineering and clear communication",
+    "Sorgfältige Entwicklung und klare Kommunikation"
+  ],
+  "Najpierw realny problem": [
+    "Start with the real problem",
+    "Beim tatsächlichen Problem beginnen"
+  ],
+  "Jasny zakres i komunikacja": [
+    "Clear scope and communication",
+    "Klarer Umfang und klare Kommunikation"
+  ],
+  "Czytelny, testowalny kod": [
+    "Readable, testable code",
+    "Lesbarer, testbarer Code"
+  ],
+  "Bezpieczeństwo i backup": [
+    "Security and backups",
+    "Sicherheit und Backups"
+  ],
+  "Wdrożenie i weryfikacja": [
+    "Deployment and verification",
+    "Deployment und Überprüfung"
+  ],
+  "Programista Full Stack · Bydgoszcz": [
+    "Full Stack developer · Poland",
+    "Full-Stack-Entwickler · Polen"
+  ],
+  "Usługi i współpraca B2B": [
+    "Development services and B2B cooperation",
+    "Entwicklungsleistungen und B2B-Zusammenarbeit"
+  ],
+  "Wspieram firmy i zespoły w rozwoju aplikacji, sklepów internetowych, API i automatyzacji. Możemy zacząć od jednego zadania albo ustalić regularną współpracę przy Twoim projekcie.": [
+    "I support businesses and teams developing applications, online shops, APIs and automation. We can start with one task or arrange ongoing cooperation on your project.",
+    "Ich unterstütze Unternehmen und Teams bei Anwendungen, Onlineshops, APIs und Automatisierung. Wir können mit einer Aufgabe beginnen oder eine laufende Zusammenarbeit an Ihrem Projekt vereinbaren."
+  ],
+  "Jak możemy współpracować": [
+    "Ways to work together",
+    "Möglichkeiten der Zusammenarbeit"
+  ],
+  "Jednorazowo lub na dłużej": [
+    "One-off tasks or ongoing work",
+    "Einzelaufträge oder laufende Mitarbeit"
+  ],
+  "Jednorazowe wsparcie": [
+    "One-off support",
+    "Einmalige Unterstützung"
+  ],
+  "Poprawka błędu, nowa funkcja, integracja API, skrypt albo pomoc przy wdrożeniu. Ustalamy zadanie, sposób sprawdzenia efektu i termin realizacji.": [
+    "A bug fix, new feature, API integration, script or deployment support. We agree on the task, acceptance criteria and delivery date.",
+    "Eine Fehlerkorrektur, neue Funktion, API-Integration, ein Skript oder Unterstützung beim Deployment. Wir vereinbaren die Aufgabe, die Prüfung des Ergebnisses und den Termin."
+  ],
+  "Długoterminowa współpraca": [
+    "Long-term cooperation",
+    "Langfristige Zusammenarbeit"
+  ],
+  "Regularny rozwój aplikacji lub sklepu, praca nad kolejnymi funkcjami i wsparcie istniejącego zespołu. Ustalamy priorytety i dzielimy pracę na konkretne zadania.": [
+    "Ongoing application or shop development, new features and support for an existing team. We set priorities and break work into specific tasks.",
+    "Regelmäßige Weiterentwicklung einer Anwendung oder eines Shops, neue Funktionen und Unterstützung eines bestehenden Teams. Wir legen Prioritäten fest und teilen die Arbeit in konkrete Aufgaben auf."
+  ],
+  "Po kilka godzin dziennie": [
+    "A few hours a day",
+    "Einige Stunden täglich"
+  ],
+  "Dodatkowe projekty realizuję poza pracą zawodową. Mogę przeznaczyć na współpracę po kilka godzin dziennie; dostępność i terminy uzgadniamy przed rozpoczęciem.": [
+    "I take on additional projects alongside my main work. I can dedicate a few hours a day; we agree on availability and deadlines before starting.",
+    "Zusätzliche Projekte bearbeite ich neben meiner Haupttätigkeit. Dafür stehen mir einige Stunden täglich zur Verfügung; Verfügbarkeit und Termine klären wir vor Beginn."
+  ],
+  "Współpracujemy w formule B2B. Zakres, rozliczenie i harmonogram ustalamy na podstawie potrzeb projektu. Wstępna rozmowa i orientacyjna wycena są bezpłatne.": [
+    "We work on a B2B basis. Scope, pricing and schedule depend on the project's needs. The initial conversation and an indicative quote are free.",
+    "Die Zusammenarbeit erfolgt auf B2B-Basis. Umfang, Vergütung und Zeitplan richten sich nach dem Projektbedarf. Das Erstgespräch und eine unverbindliche Kostenschätzung sind kostenlos."
+  ],
+  "Omówmy zakres współpracy": [
+    "Let's discuss the scope",
+    "Umfang der Zusammenarbeit besprechen"
+  ],
+  "Zakres wsparcia": [
+    "Areas of support",
+    "Leistungsumfang"
+  ],
+  "W czym mogę pomóc przy Twoim projekcie": [
+    "How I can help with your project",
+    "Wobei ich Ihr Projekt unterstützen kann"
+  ],
+  "Przykładowe zadania": [
+    "Example tasks",
+    "Beispielaufgaben"
+  ],
+  "Porozmawiajmy o tym zakresie": [
+    "Let's discuss this area",
+    "Über diesen Bereich sprechen"
+  ],
+  "Aplikacje, CMS i automatyzacje w praktyce": [
+    "Applications, CMS and automation in practice",
+    "Anwendungen, CMS und Automatisierung in der Praxis"
+  ],
+  "Strona i CMS pracowni wnętrz, narzędzia wideo, platforma FastAPI, integracja Twitch oraz prywatny transfer plików pokazują mój zakres pracy: interfejs, backend, dane i wdrożenia.": [
+    "An interior design website and CMS, video tools, a FastAPI platform, Twitch integration and private file transfer demonstrate my work across interfaces, backends, data and deployments.",
+    "Eine Website mit CMS für ein Innenarchitekturbüro, Videowerkzeuge, eine FastAPI-Plattform, eine Twitch-Integration und privater Dateitransfer zeigen meine Arbeit an Oberflächen, Backends, Daten und Deployments."
+  ],
+  "Problem": [
+    "Problem",
+    "Ausgangslage"
+  ],
+  "Zakres rozwiązania": [
+    "Solution",
+    "Lösung"
+  ],
+  "Mój wkład": [
+    "My contribution",
+    "Mein Beitrag"
+  ],
+  "Rezultat": [
+    "Outcome",
+    "Ergebnis"
+  ],
+  "Technologie": [
+    "Technologies",
+    "Technologien"
+  ],
+  "Zobacz publiczny serwis": [
+    "View public website",
+    "Öffentliche Website ansehen"
+  ],
+  "Zobacz kanał YouTube": [
+    "View YouTube channel",
+    "YouTube-Kanal ansehen"
+  ],
+  "Zobacz repozytorium": [
+    "View repository",
+    "Repository ansehen"
+  ],
+  "Doświadczenie w rozwoju sklepów internetowych": [
+    "Experience developing online shops",
+    "Erfahrung in der Entwicklung von Onlineshops"
+  ],
+  "Od 2019 roku uczestniczę w rozwoju i utrzymaniu sklepów internetowych mdd.pl oraz mdd.eu. Zakres pracy obejmuje rozwój funkcjonalności, poprawki, optymalizację, integracje, pracę z danymi i rozwiązywanie problemów technicznych.": [
+    "Since 2019, I have contributed to developing and maintaining the mdd.pl and mdd.eu online shops. My work covers features, fixes, optimisation, integrations, data and technical troubleshooting.",
+    "Seit 2019 wirke ich an der Entwicklung und Wartung der Onlineshops mdd.pl und mdd.eu mit. Meine Arbeit umfasst Funktionen, Korrekturen, Optimierung, Integrationen, Daten und die Lösung technischer Probleme."
+  ],
+  "Języki": [
+    "Languages",
+    "Programmiersprachen"
+  ],
+  "responsywne interfejsy": [
+    "responsive interfaces",
+    "Responsive Oberflächen"
+  ],
+  "semantyczny HTML": [
+    "semantic HTML",
+    "Semantisches HTML"
+  ],
+  "Backend i API": [
+    "Backend and APIs",
+    "Backend und APIs"
+  ],
+  "CMS i media": [
+    "CMS and media",
+    "CMS und Medien"
+  ],
+  "edycja i kolejność realizacji": [
+    "project editing and ordering",
+    "Bearbeitung und Sortierung von Projekten"
+  ],
+  "WebP i optymalizacja zdjęć": [
+    "WebP and image optimisation",
+    "WebP und Bildoptimierung"
+  ],
+  "Bazy danych": [
+    "Databases",
+    "Datenbanken"
+  ],
+  "Linux i wdrożenia": [
+    "Linux and deployment",
+    "Linux und Deployment"
+  ],
+  "nginx i reverse proxy": [
+    "nginx and reverse proxies",
+    "nginx und Reverse-Proxys"
+  ],
+  "domeny i DNS": [
+    "domains and DNS",
+    "Domains und DNS"
+  ],
+  "Git i GitHub": [
+    "Git and GitHub",
+    "Git und GitHub"
+  ],
+  "automatyczne wdrożenia": [
+    "automated deployments",
+    "Automatisierte Deployments"
+  ],
+  "Bezpieczeństwo i utrzymanie": [
+    "Security and maintenance",
+    "Sicherheit und Wartung"
+  ],
+  "auth i RBAC": [
+    "authentication and RBAC",
+    "Authentifizierung und RBAC"
+  ],
+  "sudoers i allowlisty": [
+    "sudoers and allowlists",
+    "sudoers und Positivlisten"
+  ],
+  "backup, restore i retencja": [
+    "backup, restore and retention",
+    "Backup, Wiederherstellung und Aufbewahrung"
+  ],
+  "testy integralności": [
+    "integrity checks",
+    "Integritätsprüfungen"
+  ],
+  "monitoring i health-checki": [
+    "monitoring and health checks",
+    "Monitoring und Zustandsprüfungen"
+  ],
+  "watchdogi i diagnostyka": [
+    "watchdogs and diagnostics",
+    "Watchdogs und Diagnose"
+  ],
+  "Integracje i architektura": [
+    "Integrations and architecture",
+    "Integrationen und Architektur"
+  ],
+  "przetwarzanie plików": [
+    "file processing",
+    "Dateiverarbeitung"
+  ],
+  "separacja usług i repozytoriów": [
+    "separation of services and repositories",
+    "Trennung von Diensten und Repositories"
+  ],
+  "Serwery gier": [
+    "Game servers",
+    "Spieleserver"
+  ],
+  "CS 1.6 i ReHLDS": [
+    "CS 1.6 and ReHLDS",
+    "CS 1.6 und ReHLDS"
+  ],
+  "L4D2 i SourceMod": [
+    "L4D2 and SourceMod",
+    "L4D2 und SourceMod"
+  ],
+  "Minecraft i Paper": [
+    "Minecraft and Paper",
+    "Minecraft und Paper"
+  ],
+  "Technologie, z których korzystam w pracy i projektach": [
+    "Technologies I use at work and in my projects",
+    "Technologien aus meiner Arbeit und meinen Projekten"
+  ],
+  "Warsztat rozwijany w pracy nad e-commerce, stroną LekkaForma, platformą FastAPI i narzędziami Python. Dobieram rozwiązania do zadania i istniejącego środowiska projektu.": [
+    "A toolkit developed through e-commerce work, the LekkaForma website, a FastAPI platform and Python tools. I choose solutions that suit the task and the project's existing environment.",
+    "Mein Werkzeugkasten wächst durch E-Commerce-Projekte, die LekkaForma-Website, eine FastAPI-Plattform und Python-Werkzeuge. Ich wähle Lösungen passend zur Aufgabe und zur bestehenden Projektumgebung."
+  ],
+  "Kontakt i współpraca": [
+    "Contact and cooperation",
+    "Kontakt und Zusammenarbeit"
+  ],
+  "Porozmawiajmy o Twoim projekcie": [
+    "Let's talk about your project",
+    "Sprechen wir über Ihr Projekt"
+  ],
+  "Potrzebujesz jednej poprawki, nowej funkcji lub regularnego wsparcia programisty? Opisz projekt, zakres pomocy i planowany termin — ustalimy możliwości współpracy.": [
+    "Need a fix, a new feature or ongoing development support? Describe your project, the help you need and your target timeline so we can discuss working together.",
+    "Benötigen Sie eine Korrektur, eine neue Funktion oder regelmäßige Entwicklungsunterstützung? Beschreiben Sie Ihr Projekt, den gewünschten Umfang und Zeitplan, damit wir die Zusammenarbeit besprechen können."
+  ],
+  "Jednorazowe zadanie lub stałe wsparcie": [
+    "A single task or ongoing support",
+    "Eine einzelne Aufgabe oder laufende Unterstützung"
+  ],
+  "Jestem programistą Full Stack z Bydgoszczy. Mogę przeznaczyć na dodatkową współpracę B2B po kilka godzin dziennie poza pracą zawodową. Dostępność, zakres i terminy ustalamy wspólnie.": [
+    "I am a Full Stack developer based in Bydgoszcz, Poland. I can dedicate a few hours a day to additional B2B work alongside my main role. We agree on availability, scope and deadlines together.",
+    "Ich bin Full-Stack-Entwickler aus Bydgoszcz, Polen. Neben meiner Haupttätigkeit stehen mir einige Stunden täglich für zusätzliche B2B-Aufträge zur Verfügung. Verfügbarkeit, Umfang und Termine klären wir gemeinsam."
+  ],
+  "Wstępna rozmowa i orientacyjna wycena są bezpłatne. Możemy zacząć od konkretnego zadania i ustalić dalsze wsparcie, jeśli projekt go potrzebuje.": [
+    "The initial conversation and an indicative quote are free. We can start with a specific task and arrange further support if your project needs it.",
+    "Das Erstgespräch und eine unverbindliche Kostenschätzung sind kostenlos. Wir können mit einer konkreten Aufgabe beginnen und bei Bedarf weitere Unterstützung vereinbaren."
+  ],
+  "E-mail": [
+    "Email",
+    "E-Mail"
+  ],
+  "Telefon": [
+    "Phone",
+    "Telefon"
+  ],
+  "Polityka prywatności": [
+    "Privacy policy",
+    "Datenschutzerklärung"
+  ],
+  "Dokument informacyjny": [
+    "Privacy information",
+    "Datenschutzinformationen"
+  ],
+  "Poniższa treść wyjaśnia, jakie dane są przetwarzane przez serwis Lemanczyk-IT, panele i serwery gier.": [
+    "The following explains which data is processed by the Lemanczyk-IT website, dashboards and game servers.",
+    "Im Folgenden wird erläutert, welche Daten durch die Website, Dashboards und Spieleserver von Lemanczyk-IT verarbeitet werden."
+  ],
+  "1. Administrator danych": [
+    "1. Data controller",
+    "1. Verantwortlicher"
+  ],
+  "Administratorem danych jest": [
+    "The data controller is",
+    "Verantwortlicher für die Datenverarbeitung ist"
+  ],
+  ", NIP": [
+    ", Polish tax ID",
+    ", polnische Steuernummer"
+  ],
+  ". Kontakt:": [
+    ". Contact:",
+    ". Kontakt:"
+  ],
+  "2. Formularz kontaktowy": [
+    "2. Contact form",
+    "2. Kontaktformular"
+  ],
+  "Formularz może zbierać imię lub nazwę firmy, adres e-mail, opcjonalny telefon, temat, opis projektu, przedział budżetu i oczekiwany termin. Dane są używane wyłącznie do odpowiedzi, ustalenia możliwości współpracy i przygotowania oferty.": [
+    "The form may collect your name or company name, email address, optional phone number, subject, project description, budget range and expected deadline. Data is used only to respond, discuss possible cooperation and prepare an offer.",
+    "Das Formular kann Ihren Namen oder Firmennamen, Ihre E-Mail-Adresse, optional Ihre Telefonnummer, den Betreff, die Projektbeschreibung, den Budgetrahmen und den gewünschten Termin erfassen. Diese Daten werden ausschließlich zur Beantwortung, zur Klärung einer möglichen Zusammenarbeit und zur Angebotserstellung verwendet."
+  ],
+  "3. Serwery gier i statystyki graczy": [
+    "3. Game servers and player statistics",
+    "3. Spieleserver und Spielerstatistiken"
+  ],
+  "Podczas korzystania z serwerów CS 1.6, Left 4 Dead 2 i Minecraft przetwarzane mogą być: nick gracza, SteamID, SteamID64 lub UUID, adres IP i dane techniczne połączenia, czas wejścia i wyjścia, mapa, tryb gry oraz zdarzenia i statystyki rozgrywki. Dane nie służą do ustalania cywilnej tożsamości gracza.": [
+    "When you use the CS 1.6, Left 4 Dead 2 and Minecraft servers, the following may be processed: player nickname, SteamID, SteamID64 or UUID, IP address and technical connection data, join and leave times, map, game mode, gameplay events and statistics. The data is not used to establish a player's real-world identity.",
+    "Bei der Nutzung der Server für CS 1.6, Left 4 Dead 2 und Minecraft können folgende Daten verarbeitet werden: Spielername, SteamID, SteamID64 oder UUID, IP-Adresse und technische Verbindungsdaten, Eintritts- und Austrittszeit, Karte, Spielmodus sowie Spielereignisse und Statistiken. Die Daten dienen nicht zur Feststellung der bürgerlichen Identität eines Spielers."
+  ],
+  "CS 1.6 zapisuje między innymi czas gry, zabójstwa, zgony i infekcje. L4D2 zapisuje między innymi sesje, kampanie, mapy, głosowania oraz statystyki walki i współpracy. Minecraft korzysta z UUID, pamięci nazw, logów wejść oraz statystyk świata, takich jak czas gry, zgony, zabite moby i wykopane bloki.": [
+    "CS 1.6 records, among other things, play time, kills, deaths and infections. L4D2 records sessions, campaigns, maps, votes and combat and cooperation statistics. Minecraft uses UUIDs, remembered names, connection logs and world statistics such as play time, deaths, mobs killed and blocks mined.",
+    "CS 1.6 erfasst unter anderem Spielzeit, Abschüsse, Tode und Infektionen. L4D2 erfasst unter anderem Sitzungen, Kampagnen, Karten, Abstimmungen sowie Kampf- und Kooperationsstatistiken. Minecraft verwendet UUIDs, gespeicherte Namen, Verbindungsprotokolle und Weltstatistiken wie Spielzeit, Tode, getötete Kreaturen und abgebaute Blöcke."
+  ],
+  "4. Cele i podstawy prawne": [
+    "4. Purposes and legal bases",
+    "4. Zwecke und Rechtsgrundlagen"
+  ],
+  "Dane formularza są przetwarzane w celu podjęcia działań na żądanie osoby przed zawarciem umowy oraz prowadzenia korespondencji. Dane techniczne i dane graczy są przetwarzane na podstawie prawnie uzasadnionego interesu administratora: uruchamiania serwerów i paneli, zapewnienia ciągłości rozgrywki, prowadzenia statystyk i rankingów, diagnostyki, bezpieczeństwa, egzekwowania zasad oraz przeciwdziałania nadużyciom. Podanie identyfikatora gry i danych połączenia jest technicznie konieczne do dołączenia do danego serwera. Nie są podejmowane decyzje wywołujące skutki prawne wyłącznie w sposób zautomatyzowany.": [
+    "Contact-form data is processed to take steps at the individual's request before entering into a contract and to handle correspondence. Technical and player data is processed on the basis of the controller's legitimate interests: running servers and dashboards, ensuring continuity of play, maintaining statistics and rankings, diagnostics, security, enforcing rules and preventing abuse. A game identifier and connection data are technically necessary to join a server. No decisions with legal effects are made solely by automated means.",
+    "Kontaktformulardaten werden verarbeitet, um auf Anfrage der betroffenen Person vorvertragliche Maßnahmen durchzuführen und Korrespondenz zu führen. Technische Daten und Spielerdaten werden auf Grundlage berechtigter Interessen des Verantwortlichen verarbeitet: Betrieb von Servern und Dashboards, Gewährleistung eines kontinuierlichen Spielbetriebs, Statistiken und Ranglisten, Diagnose, Sicherheit, Durchsetzung von Regeln und Missbrauchsprävention. Eine Spielkennung und Verbindungsdaten sind technisch erforderlich, um einem Server beizutreten. Es werden keine Entscheidungen mit rechtlicher Wirkung ausschließlich automatisiert getroffen."
+  ],
+  "5. Dane widoczne publicznie": [
+    "5. Publicly visible data",
+    "5. Öffentlich sichtbare Daten"
+  ],
+  "Publiczne panele mogą pokazywać status serwera, bieżący nick gracza, wynik i czas bieżącej sesji oraz zagregowane albo przypisane do nicku statystyki rozgrywki. Pełne identyfikatory SteamID, SteamID64 i UUID nie są przeznaczone do publicznej prezentacji; pozostają dostępne tylko w zakresie administracyjnym niezbędnym do obsługi serwera. Gracz może zmienić swój nick niezależnie od administratora.": [
+    "Public dashboards may show server status, a player's current nickname, score and current session duration, and gameplay statistics aggregated or associated with a nickname. Full SteamID, SteamID64 and UUID identifiers are not intended for public display; they remain available only to the extent needed for server administration. Players can change their nicknames independently of the administrator.",
+    "Öffentliche Dashboards können den Serverstatus, den aktuellen Spielernamen, den Punktestand und die Dauer der laufenden Sitzung sowie zusammengefasste oder einem Spielernamen zugeordnete Spielstatistiken anzeigen. Vollständige SteamID-, SteamID64- und UUID-Kennungen sind nicht zur öffentlichen Anzeige bestimmt; sie bleiben nur im für die Serververwaltung erforderlichen Umfang zugänglich. Spieler können ihren Namen unabhängig vom Administrator ändern."
+  ],
+  "6. Okres przechowywania": [
+    "6. Retention period",
+    "6. Speicherdauer"
+  ],
+  "Standardowe, rotowane logi techniczne serwerów gier są utrzymywane przez maksymalnie 30 dni, chyba że konkretny fragment jest potrzebny dłużej do wyjaśnienia incydentu, obrony roszczeń albo egzekwowania bana. Profil i indywidualne statystyki gracza przestają być prezentowane w panelach po 30 dniach bez aktywności. Historyczne wyniki całego serwera mogą pozostać w postaci zagregowanej, bez wskazywania nieaktywnego gracza.": [
+    "Standard rotating technical logs for game servers are retained for up to 30 days, unless a specific portion is needed longer to investigate an incident, defend claims or enforce a ban. Player profiles and individual statistics stop appearing in dashboards after 30 days of inactivity. Historical server-wide results may remain aggregated without identifying an inactive player.",
+    "Reguläre, rotierende technische Protokolle der Spieleserver werden höchstens 30 Tage aufbewahrt, sofern ein bestimmter Ausschnitt nicht länger zur Aufklärung eines Vorfalls, zur Abwehr von Ansprüchen oder zur Durchsetzung einer Sperre benötigt wird. Spielerprofile und individuelle Statistiken werden nach 30 Tagen Inaktivität nicht mehr in den Dashboards angezeigt. Historische Gesamtergebnisse des Servers können in aggregierter Form ohne Zuordnung zu einem inaktiven Spieler erhalten bleiben."
+  ],
+  "Dane wymagane przez samą grę do zachowania postępu — na przykład dane świata, ekwipunku i osiągnięć Minecraft — mogą być przechowywane dłużej, dopóki działa świat lub są potrzebne do jego ciągłości. Pozostałe identyfikatory i dane szczegółowe są usuwane albo anonimizowane po ustaniu celu i podczas okresowych przeglądów. Dane bana są przechowywane do jego cofnięcia. Kopie bezpieczeństwa podlegają ograniczonej rotacji i nie są używane do odtwarzania danych usuniętych na skutecznie zrealizowane żądanie, chyba że wymaga tego bezpieczeństwo lub obowiązek prawny.": [
+    "Data the game itself needs to preserve progress, such as Minecraft world, inventory and achievement data, may be retained longer while the world is running or where needed for continuity. Other identifiers and detailed data are deleted or anonymised once their purpose ends and during periodic reviews. Ban data is kept until the ban is lifted. Backups have limited rotation and are not used to restore data deleted following a fulfilled request, unless security or a legal obligation requires it.",
+    "Daten, die das Spiel selbst zur Erhaltung des Fortschritts benötigt – etwa Minecraft-Welt-, Inventar- und Erfolgsdaten –, können länger gespeichert werden, solange die Welt betrieben wird oder dies für ihre Kontinuität erforderlich ist. Andere Kennungen und Detaildaten werden nach Wegfall des Zwecks und im Rahmen regelmäßiger Überprüfungen gelöscht oder anonymisiert. Sperrdaten werden bis zur Aufhebung der Sperre gespeichert. Backups unterliegen einer begrenzten Rotation und dienen nicht zur Wiederherstellung von Daten, die aufgrund eines erfolgreich erfüllten Antrags gelöscht wurden, es sei denn, die Sicherheit oder eine gesetzliche Pflicht erfordert dies."
+  ],
+  "7. Hosting i logi strony": [
+    "7. Hosting and website logs",
+    "7. Hosting und Website-Protokolle"
+  ],
+  "Serwis i panele działają na administrowanym VPS. Serwer WWW może zapisywać adres IP, czas żądania, adres zasobu, kod odpowiedzi i informacje o przeglądarce. Logi służą bezpieczeństwu, diagnostyce i utrzymaniu.": [
+    "The website and dashboards run on an administered VPS. The web server may log IP addresses, request times, resource paths, response codes and browser information. Logs are used for security, diagnostics and maintenance.",
+    "Website und Dashboards laufen auf einem verwalteten VPS. Der Webserver kann IP-Adresse, Anfragezeit, Ressourcenadresse, Antwortcode und Browserinformationen protokollieren. Die Protokolle dienen Sicherheit, Diagnose und Wartung."
+  ],
+  "8. Cookies i zasoby zewnętrzne": [
+    "8. Cookies and external resources",
+    "8. Cookies und externe Ressourcen"
+  ],
+  "Serwis nie korzysta z analityki marketingowej ani reklamowych plików cookies. Formularz nie wymaga konta. Strona używa lokalnych zasobów. GitHub, mdd.pl, mdd.eu i publiczne serwisy projektów są linkami zewnętrznymi, które stosują własne zasady prywatności.": [
+    "The website uses no marketing analytics or advertising cookies. The contact form does not require an account. The website uses local resources. GitHub, mdd.pl, mdd.eu and public project sites are external links subject to their own privacy policies.",
+    "Die Website verwendet weder Marketinganalysen noch Werbe-Cookies. Das Kontaktformular erfordert kein Konto. Die Website verwendet lokale Ressourcen. GitHub, mdd.pl, mdd.eu und öffentliche Projektseiten sind externe Links, für die eigene Datenschutzbestimmungen gelten."
+  ],
+  "9. Odbiorcy, bezpieczeństwo i narzędzia AI": [
+    "9. Recipients, security and AI tools",
+    "9. Empfänger, Sicherheit und KI-Werkzeuge"
+  ],
+  "Dane mogą być przetwarzane przez dostawców infrastruktury, poczty i zabezpieczeń wyłącznie w zakresie koniecznym do działania usług. Formularz korzysta z": [
+    "Data may be processed by infrastructure, email and security providers only to the extent necessary to operate the services. The form uses",
+    "Daten können durch Infrastruktur-, E-Mail- und Sicherheitsanbieter ausschließlich im für den Betrieb erforderlichen Umfang verarbeitet werden. Das Formular verwendet"
+  ],
+  ". W celu egzekwowania limitu wysyłki serwer przechowuje krótkotrwale nieodwracalne skróty adresu IP i znormalizowanego e-maila.": [
+    ". To enforce sending limits, the server briefly stores irreversible hashes of the IP address and normalised email address.",
+    ". Zur Durchsetzung des Versandlimits speichert der Server kurzzeitig nicht umkehrbare Hashwerte der IP-Adresse und der normalisierten E-Mail-Adresse."
+  ],
+  "Narzędzia AI mogą wspierać programowanie, redakcję i diagnostykę techniczną. Nie podejmują decyzji dotyczących użytkowników ani graczy. Materiał przekazywany do takich narzędzi powinien być wcześniej ograniczony do niezbędnego zakresu i pozbawiony sekretów oraz zbędnych identyfikatorów. Danych z formularza, pełnych adresów IP ani całych baz graczy nie należy przekazywać do narzędzi AI.": [
+    "AI tools may support programming, editing and technical diagnostics. They do not make decisions about users or players. Material supplied to these tools should first be limited to what is necessary and stripped of secrets and unnecessary identifiers. Contact-form data, full IP addresses and complete player databases should not be sent to AI tools.",
+    "KI-Werkzeuge können Programmierung, Textbearbeitung und technische Diagnose unterstützen. Sie treffen keine Entscheidungen über Benutzer oder Spieler. Übermittelte Inhalte sollen zuvor auf das erforderliche Maß beschränkt und von Geheimnissen und unnötigen Kennungen bereinigt werden. Kontaktformulardaten, vollständige IP-Adressen und komplette Spielerdatenbanken sollen nicht an KI-Werkzeuge übermittelt werden."
+  ],
+  "10. Prawa użytkownika i gracza": [
+    "10. User and player rights",
+    "10. Rechte von Benutzern und Spielern"
+  ],
+  "Możesz żądać dostępu do danych, sprostowania, usunięcia lub ograniczenia przetwarzania oraz wnieść sprzeciw z przyczyn związanych z Twoją szczególną sytuacją. Możesz również złożyć skargę do Prezesa Urzędu Ochrony Danych Osobowych. Realizacja niektórych żądań może wymagać potwierdzenia identyfikatora konta gry, aby dane nie zostały ujawnione niewłaściwej osobie.": [
+    "You may request access, rectification, erasure or restriction of processing and object on grounds relating to your particular situation. You may also lodge a complaint with the President of the Polish Personal Data Protection Office. Some requests may require confirmation of the game account identifier to avoid disclosing data to the wrong person.",
+    "Sie können Auskunft, Berichtigung, Löschung oder Einschränkung der Verarbeitung verlangen und aus Gründen, die sich aus Ihrer besonderen Situation ergeben, Widerspruch einlegen. Sie können außerdem Beschwerde beim Präsidenten der polnischen Datenschutzbehörde einreichen. Bei bestimmten Anträgen kann die Bestätigung der Spielkontokennung erforderlich sein, damit Daten nicht an eine unberechtigte Person weitergegeben werden."
+  ],
+  "11. Kontakt i zmiany": [
+    "11. Contact and changes",
+    "11. Kontakt und Änderungen"
+  ],
+  "Pytania i żądania dotyczące prywatności wyślij na": [
+    "Send privacy questions and requests to",
+    "Fragen und Anträge zum Datenschutz richten Sie bitte an"
+  ],
+  ". Zaktualizowana polityka obowiązuje od 20 sierpnia 2026 r. i może być zmieniana wraz ze sposobem działania usług.": [
+    ". This updated policy is effective from 20 August 2026 and may change as the services evolve.",
+    ". Diese aktualisierte Erklärung gilt seit dem 20. August 2026 und kann bei Änderungen der Dienste angepasst werden."
+  ],
+  "Nie znaleziono strony | Lemanczyk-IT": [
+    "Page not found | Lemanczyk-IT",
+    "Seite nicht gefunden | Lemanczyk-IT"
+  ],
+  "Podany adres nie istnieje. Wróć na stronę główną Lemanczyk-IT.": [
+    "This address does not exist. Return to the Lemanczyk-IT homepage.",
+    "Diese Adresse existiert nicht. Kehren Sie zur Lemanczyk-IT-Startseite zurück."
+  ],
+  "Błąd 404": [
+    "Error 404",
+    "Fehler 404"
+  ],
+  "Ta strona nie istnieje": [
+    "This page does not exist",
+    "Diese Seite existiert nicht"
+  ],
+  "Adres mógł się zmienić albo zawiera błąd.": [
+    "The address may have changed or contain an error.",
+    "Die Adresse wurde möglicherweise geändert oder enthält einen Fehler."
+  ],
+  "Wróć na stronę główną": [
+    "Back to the homepage",
+    "Zur Startseite"
+  ],
+  "Przejdź do treści": [
+    "Skip to content",
+    "Zum Inhalt springen"
+  ],
+  "Lemanczyk-IT — strona główna": [
+    "Lemanczyk-IT — homepage",
+    "Lemanczyk-IT – Startseite"
+  ],
+  "Główna nawigacja": [
+    "Main navigation",
+    "Hauptnavigation"
+  ],
+  "Zamknij menu": [
+    "Close menu",
+    "Menü schließen"
+  ],
+  "Otwórz menu": [
+    "Open menu",
+    "Menü öffnen"
+  ],
+  "Nawigacja mobilna": [
+    "Mobile navigation",
+    "Mobile Navigation"
+  ],
+  "Programista Full Stack z Bydgoszczy. Jednorazowe wsparcie i długoterminowa współpraca B2B przy aplikacjach, e-commerce, integracjach API i automatyzacjach.": [
+    "Full Stack developer based in Bydgoszcz, Poland. One-off tasks and ongoing B2B cooperation on applications, e-commerce, API integrations and automation.",
+    "Full-Stack-Entwickler aus Bydgoszcz, Polen. Einzelaufträge und langfristige B2B-Zusammenarbeit bei Anwendungen, E-Commerce, API-Integrationen und Automatisierung."
+  ],
+  "NIP:": [
+    "Polish tax ID:",
+    "Polnische Steuernummer:"
+  ],
+  "Nawigacja": [
+    "Navigation",
+    "Navigation"
+  ],
+  "Kontakt": [
+    "Contact",
+    "Kontakt"
+  ],
+  "Lemanczyk-IT. Wszelkie prawa zastrzeżone.": [
+    "Lemanczyk-IT. All rights reserved.",
+    "Lemanczyk-IT. Alle Rechte vorbehalten."
+  ],
+  "Serwis jest rozwijany z wykorzystaniem narzędzi AI wspierających programowanie i redakcję. Publikowane treści oraz zmiany są weryfikowane i zatwierdzane przez autora.": [
+    "The website is developed with AI tools supporting programming and editing. Published content and changes are reviewed and approved by the author.",
+    "Die Website wird mithilfe von KI-Werkzeugen für Programmierung und Textbearbeitung weiterentwickelt. Veröffentlichte Inhalte und Änderungen werden vom Autor geprüft und freigegeben."
+  ],
+  "Nie udało się teraz wysłać wiadomości. Spróbuj ponownie później lub napisz bezpośrednio na michal@lemanczyk-it.pl.": [
+    "Your message could not be sent. Please try again later or email michal@lemanczyk-it.pl directly.",
+    "Ihre Nachricht konnte nicht gesendet werden. Bitte versuchen Sie es später erneut oder schreiben Sie direkt an michal@lemanczyk-it.pl."
+  ],
+  "Potwierdź zabezpieczenie formularza przed wysłaniem.": [
+    "Please complete the form security check before sending.",
+    "Bitte bestätigen Sie vor dem Senden die Sicherheitsprüfung des Formulars."
+  ],
+  "Wiadomość została wysłana. Dziękuję za kontakt. Odpowiem tak szybko, jak będzie to możliwe.": [
+    "Your message has been sent. Thank you for getting in touch. I will reply as soon as possible.",
+    "Ihre Nachricht wurde gesendet. Vielen Dank für Ihre Anfrage. Ich antworte so bald wie möglich."
+  ],
+  "Imię lub firma": [
+    "Name or company",
+    "Name oder Firma"
+  ],
+  "(opcjonalnie)": [
+    "(optional)",
+    "(optional)"
+  ],
+  "Temat": [
+    "Subject",
+    "Betreff"
+  ],
+  "Opis projektu": [
+    "Project description",
+    "Projektbeschreibung"
+  ],
+  "Napisz, czego potrzebujesz, jaki problem chcesz rozwiązać i jaki termin bierzesz pod uwagę.": [
+    "Describe what you need, the problem you want to solve and your expected timeline.",
+    "Beschreiben Sie Ihren Bedarf, das zu lösende Problem und Ihren gewünschten Zeitrahmen."
+  ],
+  "Budżet": [
+    "Budget (PLN)",
+    "Budget (PLN)"
+  ],
+  "Wybierz przedział": [
+    "Select a range",
+    "Budgetrahmen wählen"
+  ],
+  "do 3 000 zł": [
+    "up to PLN 3,000",
+    "bis 3.000 PLN"
+  ],
+  "3 000–8 000 zł": [
+    "PLN 3,000–8,000",
+    "3.000–8.000 PLN"
+  ],
+  "8 000–20 000 zł": [
+    "PLN 8,000–20,000",
+    "8.000–20.000 PLN"
+  ],
+  "powyżej 20 000 zł": [
+    "over PLN 20,000",
+    "über 20.000 PLN"
+  ],
+  "do ustalenia": [
+    "to be agreed",
+    "nach Vereinbarung"
+  ],
+  "Termin": [
+    "Timeline",
+    "Zeitplan"
+  ],
+  "Np. planowany start współpracy": [
+    "E.g. preferred project start",
+    "Z. B. gewünschter Projektbeginn"
+  ],
+  "Strona internetowa": [
+    "Website",
+    "Website"
+  ],
+  "Akceptuję": [
+    "I accept the",
+    "Ich akzeptiere die"
+  ],
+  "politykę prywatności": [
+    "privacy policy",
+    "Datenschutzerklärung"
+  ],
+  "i przetwarzanie danych w celu odpowiedzi na wiadomość.": [
+    "and the processing of my data to respond to my message.",
+    "und die Verarbeitung meiner Daten zur Beantwortung meiner Nachricht."
+  ],
+  "Ładowanie zabezpieczenia formularza…": [
+    "Loading the form security check…",
+    "Die Sicherheitsprüfung wird geladen…"
+  ],
+  "Zabezpieczenie formularza nie zostało załadowane. Możesz napisać bezpośrednio na": [
+    "The form security check could not be loaded. You can email me directly at",
+    "Die Sicherheitsprüfung konnte nicht geladen werden. Schreiben Sie mir direkt an"
+  ],
+  "Formularz jest chroniony przez Cloudflare Turnstile oraz limit wysyłki. Obowiązują": [
+    "This form is protected by Cloudflare Turnstile and a sending limit. The following apply:",
+    "Dieses Formular ist durch Cloudflare Turnstile und ein Versandlimit geschützt. Es gelten die"
+  ],
+  "zasady prywatności": [
+    "privacy policy",
+    "Datenschutzbestimmungen"
+  ],
+  "i": [
+    "and",
+    "und"
+  ],
+  "warunki Cloudflare": [
+    "Cloudflare terms",
+    "Cloudflare-Nutzungsbedingungen"
+  ],
+  "Wysyłanie…": [
+    "Sending…",
+    "Wird gesendet…"
+  ],
+  "Wyślij zapytanie": [
+    "Send enquiry",
+    "Anfrage senden"
+  ],
+  "Kolejną wiadomość możesz wysłać po zakończeniu odliczania.": [
+    "You can send another message when the countdown ends.",
+    "Nach Ablauf des Countdowns können Sie eine weitere Nachricht senden."
+  ],
+  "Data założenia firmy": [
+    "Business established",
+    "Gründungsdatum"
+  ],
+  "Status VAT": [
+    "VAT status",
+    "Umsatzsteuerstatus"
+  ],
+  "Czynny VAT europejski:": [
+    "Active EU VAT registration:",
+    "Aktive EU-Umsatzsteuerregistrierung:"
+  ],
+  "Data rejestracji VAT": [
+    "VAT registration date",
+    "Datum der Umsatzsteuerregistrierung"
+  ],
+  "Dane firmy | Lemanczyk-IT": [
+    "Company Details | Lemanczyk-IT",
+    "Unternehmensangaben | Lemanczyk-IT"
+  ],
+  "Dane rejestrowe działalności MICHAŁ LEMANCZYK IT.": [
+    "Registration details for MICHAŁ LEMANCZYK IT.",
+    "Registrierungsdaten von MICHAŁ LEMANCZYK IT."
+  ],
+  "Dane firmy": [
+    "Company details",
+    "Unternehmensangaben"
+  ],
+  "NIP: 9532817901": [
+    "Polish tax ID: 9532817901",
+    "Polnische Steuernummer: 9532817901"
+  ],
+  "Podstawowe dane do faktury i szybkiej weryfikacji działalności.": [
+    "Essential details for invoicing and business verification.",
+    "Grundlegende Angaben für Rechnungen und zur Überprüfung des Unternehmens."
+  ],
+  "Źródło danych: Wykaz podatników VAT Ministerstwa Finansów, stan na 2026-06-15.": [
+    "Source: Polish Ministry of Finance VAT taxpayer register, as of 15 June 2026.",
+    "Quelle: Umsatzsteuerregister des polnischen Finanzministeriums, Stand: 15. Juni 2026."
+  ],
+  "Od 2019 roku": [
+    "Since 2019",
+    "Seit 2019"
+  ],
+  "Automatyzacje": [
+    "Automation",
+    "Automatisierung"
+  ],
+  "Realizacja": [
+    "Implementation",
+    "Umsetzung"
+  ],
+  "Dokumentacja": [
+    "Documentation",
+    "Dokumentation"
+  ],
+  "Warsztat": [
+    "Toolkit",
+    "Werkzeugkasten"
+  ],
+  "harmonogramy": [
+    "schedules",
+    "Zeitpläne"
+  ],
+  "Nazwa": [
+    "Name",
+    "Name"
+  ],
+  "Adres": [
+    "Address",
+    "Adresse"
+  ],
+  "Okruszki": [
+    "Breadcrumbs",
+    "Brotkrumennavigation"
+  ],
+  "domeny, DNS oraz HTTPS/TLS": [
+    "domains, DNS and HTTPS/TLS",
+    "Domains, DNS und HTTPS/TLS"
+  ],
+  "portfolio i galerie PL/EN": [
+    "Polish/English portfolio and galleries",
+    "Polnisch-englisches Portfolio und Galerien"
+  ],
+  "Ponowna wysyłka za {seconds} s": [
+    "Send again in {seconds} s",
+    "Erneut senden in {seconds} s"
+  ],
+  "Zmień język": [
+    "Change language",
+    "Sprache wechseln"
+  ],
+  "Zbyt wiele prób. Spróbuj ponownie później.": [
+    "Too many attempts. Please try again later.",
+    "Zu viele Versuche. Bitte versuchen Sie es später erneut."
+  ],
+  "Sprawdź wymagane pola formularza.": [
+    "Please check the required form fields.",
+    "Bitte prüfen Sie die Pflichtfelder im Formular."
+  ],
+  "REST, HTTP/JSON i dokumentacja OpenAPI": [
+    "REST, HTTP/JSON and OpenAPI documentation",
+    "REST, HTTP/JSON und OpenAPI-Dokumentation"
+  ],
+  "CS 1.6 / ReHLDS, L4D2 / SourceMod i Minecraft / Paper": [
+    "CS 1.6 / ReHLDS, L4D2 / SourceMod and Minecraft / Paper",
+    "CS 1.6 / ReHLDS, L4D2 / SourceMod und Minecraft / Paper"
+  ],
+  "REST i HTTP/JSON": [
+    "REST and HTTP/JSON",
+    "REST und HTTP/JSON"
+  ]
+}

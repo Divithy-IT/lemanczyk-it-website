@@ -1,48 +1,56 @@
 import { readFile } from "node:fs/promises";
+import { languages, localizedPaths, localeCodes, render } from "../.prerender/entry-server.js";
 
-const routes = ["", "o-mnie", "uslugi", "portfolio", "technologie", "kontakt", "polityka-prywatnosci", "dane-firmy"];
+const origin = "https://lemanczyk-it.pl";
+const routes = Object.values(localizedPaths).flat();
 const titles = new Set();
 const descriptions = new Set();
-let failed = false;
+const dictionary = JSON.parse(await readFile("src/app/translations.json", "utf8"));
+const sitemap = await readFile("dist/sitemap.xml", "utf8");
+const expectedUrls = routes.map(route => origin + route).sort();
+if (JSON.stringify([...sitemap.matchAll(/<loc>(.*?)<\/loc>/g)].map(match => match[1]).sort()) !== JSON.stringify(expectedUrls)) throw new Error("Sitemap does not match language routes");
 
-for (const route of routes) {
-  const file = route ? `dist/${route}/index.html` : "dist/index.html";
-  const html = await readFile(file, "utf8");
-  const title = html.match(/<title>(.*?)<\/title>/s)?.[1];
-  const description = html.match(/<meta name="description" content="(.*?)"/s)?.[1];
-  const h1Count = (html.match(/<h1(?:\s|>)/g) || []).length;
-  const expectedCanonical = `https://lemanczyk-it.pl/${route}`;
-  const checks = [
-    [title && !titles.has(title), "unikalny title"],
-    [description && !descriptions.has(description), "unikalny description"],
-    [html.includes(`rel="canonical" href="${expectedCanonical}"`), "canonical"],
-    [h1Count === 1, "jeden H1"],
-    [html.includes('<html lang="pl">'), "lang=pl"],
-    [html.includes('property="og:title"'), "Open Graph"],
-    [html.includes('application/ld+json'), "JSON-LD"],
-    [html.includes('data-prerendered="true"') && html.includes("<header") && html.includes("<footer"), "pełny HTML strony"],
-    [html.includes('href="/uslugi"') && html.includes('href="/kontakt"'), "nawigacja w HTML"],
-  ];
-  for (const [ok, label] of checks) {
-    if (!ok) { console.error(`${file}: brak lub błąd — ${label}`); failed = true; }
+for (const paths of Object.values(localizedPaths)) {
+  for (const [index, route] of paths.entries()) {
+    const language = languages[index];
+    const html = await readFile(`dist/${route === "/" ? "" : route.slice(1).replace(/\/$/, "") + "/"}index.html`, "utf8");
+    const { markup } = render(route);
+    const title = html.match(/<title>(.*?)<\/title>/s)?.[1];
+    const description = html.match(/<meta name="description" content="(.*?)"/s)?.[1];
+    const checks = [
+      [title && !titles.has(title), "unique title"],
+      [description && !descriptions.has(description), "unique description"],
+      [html.includes(`rel="canonical" href="${origin}${route}"`), "canonical"],
+      [(html.match(/<h1(?:\s|>)/g) || []).length === 1, "one H1"],
+      [html.includes(`<html lang="${language}">`), "HTML language"],
+      [html.includes(`property="og:locale" content="${localeCodes[language]}"`), "Open Graph locale"],
+      [html.includes('data-prerendered="true"') && html.includes("<header") && html.includes("<footer"), "full HTML"],
+      [html.includes(`href="${localizedPaths["/uslugi"][index]}"`) && html.includes(`href="${localizedPaths["/kontakt"][index]}"`), "local navigation"],
+      [html.includes('application/ld+json'), "structured data"],
+      [!html.includes("noindex"), "indexable page"],
+    ];
+    for (const [alternateIndex, alternate] of paths.entries()) {
+      checks.push([html.includes(`rel="alternate" hreflang="${languages[alternateIndex]}" href="${origin}${alternate}"`), `hreflang ${languages[alternateIndex]}`]);
+    }
+    checks.push([html.includes(`rel="alternate" hreflang="x-default" href="${origin}${paths[0]}"`), "x-default"]);
+    if (language !== "pl") {
+      // Catch Polish copy left in rendered content, including alt text and labels.
+      const escapedPolish = Object.keys(dictionary).filter(text => /[ąćęłńóśźż]/i.test(text)).filter(text => markup.includes(text.replaceAll('&', '&amp;').replaceAll('"', '&quot;')));
+      if (escapedPolish.length) throw new Error(`${route}: untranslated copy: ${escapedPolish.join("; ")}`);
+    }
+    const failed = checks.filter(([ok]) => !ok).map(([, label]) => label);
+    if (failed.length) throw new Error(`${route}: ${failed.join(", ")}`);
+    titles.add(title); descriptions.add(description);
   }
-  if (title) titles.add(title);
-  if (description) descriptions.add(description);
 }
-
-for (const file of ["dist/robots.txt", "dist/sitemap.xml", "dist/site.webmanifest", "dist/404/index.html", "dist/api/contact.php"]) {
-  await readFile(file);
+for (const language of languages) {
+  const prefix = language === "pl" ? "" : `/${language}`;
+  const html = await readFile(`dist${prefix}/404/index.html`, "utf8");
+  if (!html.includes('content="noindex,follow"') || !html.includes(`<html lang="${language}">`) || html.includes('rel="alternate"')) throw new Error(`Invalid 404: ${language}`);
 }
-if (failed) process.exit(1);
-console.log(`Sprawdzono ${routes.length} podstron: SEO i pliki techniczne OK.`);
+for (const file of ["dist/robots.txt", "dist/site.webmanifest", "dist/api/contact.php", "dist/hero-system-desktop-en.svg", "dist/hero-system-mobile-de.svg", "dist/og-image-de.svg"]) await readFile(file);
+console.log(`Validated ${routes.length} pages: translated HTML, navigation, canonical, hreflang, metadata, sitemap and 3 error pages.`);
 
-const pagesSource = await readFile("src/app/components/Pages.tsx", "utf8");
 const dataSource = await readFile("src/app/siteData.ts", "utf8");
-const chromeSource = await readFile("src/app/components/SiteChrome.tsx", "utf8");
-const literalIds = [...pagesSource.matchAll(/id="([a-z0-9-]+)"/g), ...chromeSource.matchAll(/id="([a-z0-9-]+)"/g)].map(match => match[1]);
 const dataIds = [...dataSource.matchAll(/\bid:\s*"([a-z0-9-]+)"/g)].map(match => match[1]);
-const allIds = [...literalIds, ...dataIds];
-const invalidIds = allIds.filter(id => !/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(id));
-const duplicateDataIds = dataIds.filter((id, index) => dataIds.indexOf(id) !== index);
-if (invalidIds.length || duplicateDataIds.length) throw new Error(`Błędne ID: ${invalidIds.join(", ")}; duplikaty danych: ${duplicateDataIds.join(", ")}`);
-console.log(`Audyt fragmentów: ${allIds.length} deklaracji ID, poprawny format, brak duplikatów danych.`);
+if (dataIds.some(id => !/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(id)) || new Set(dataIds).size !== dataIds.length) throw new Error("Invalid or duplicated content IDs");

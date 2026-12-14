@@ -22,6 +22,29 @@ Profesjonalna strona ofertowa Lemanczyk-IT, zbudowana z naciskiem na wydajność
 
 `/`, `/o-mnie`, `/uslugi`, `/portfolio`, `/technologie`, `/kontakt`, `/polityka-prywatnosci` oraz `/dane-firmy`.
 
+## Wersje językowe
+
+Strona wizytówkowa ma osiem podstron w każdym z trzech języków: polskim pod `/`, angielskim pod `/en/` i niemieckim pod `/de/` (24 indeksowalne adresy). Panele gier, Twitch Drops i moduł prywatnego transferu nie są częścią lokalizacji.
+
+| Zakładka | Polski | English | Deutsch |
+| --- | --- | --- | --- |
+| Start | `/` | `/en/` | `/de/` |
+| O mnie | `/o-mnie` | `/en/about` | `/de/ueber-mich` |
+| Usługi | `/uslugi` | `/en/services` | `/de/leistungen` |
+| Portfolio | `/portfolio` | `/en/portfolio` | `/de/portfolio` |
+| Technologie | `/technologie` | `/en/technologies` | `/de/technologien` |
+| Kontakt | `/kontakt` | `/en/contact` | `/de/kontakt` |
+| Prywatność | `/polityka-prywatnosci` | `/en/privacy-policy` | `/de/datenschutz` |
+| Dane firmy | `/dane-firmy` | `/en/company-details` | `/de/unternehmensangaben` |
+
+Przełączniki PL/EN/DE w nagłówku i stopce mają okrągłe wyróżnienie aktywnego języka. Linkują do odpowiednika aktualnej podstrony; po uruchomieniu JavaScriptu zachowują również fragment URL. Nie stosujemy automatycznego przekierowania według lokalizacji ani przeglądarki.
+
+`src/app/translations.json` zawiera angielskie i niemieckie odpowiedniki polskich treści. Nowy tekst wymaga wpisu w słowniku i użycia `t()` w komponencie albo pola w lokalizowanych danych. `src/app/i18n.tsx` jest wspólną mapą tras dla React, przełączników, canonical, hreflang i generatora HTML. Tłumaczenia obejmują formularz, jego komunikaty, CAPTCHA, dostępność, dokumenty informacyjne i ilustracje. Budżety pozostają wyraźnie oznaczone jako PLN.
+
+Build generuje osobny pełny HTML, metadane Open Graph i własny canonical dla każdej wersji. Każda strona deklaruje wzajemne `hreflang` pl/en/de i `x-default` wskazujący jej polski odpowiednik. Strony 404 są lokalizowane i mają noindex. Mapa witryny powstaje podczas buildu z tej samej mapy tras; data ostatniej aktualizacji treści jest ustawiana jawnie w generatorze.
+
+Nginx musi obsługiwać korzenie językowe, przekierowania aliasów index.html i osobne błędy 404 według konfiguracji `lemanczyk-infra/nginx/sites/default`. Reguły obejmują wyłącznie wizytówkę.
+
 ## Technologie
 
 - React 18, TypeScript i React Router;
@@ -32,7 +55,7 @@ Profesjonalna strona ofertowa Lemanczyk-IT, zbudowana z naciskiem na wydajność
 
 ## SEO
 
-Każda publiczna trasa ma unikalny tytuł, opis, canonical, Open Graph i logiczny nagłówek H1. Build renderuje pełną treść, nawigację i stopkę z tych samych komponentów React, które działają w przeglądarce. Metadane pochodzą z komponentu `Seo`, a lista publicznych tras z `sitemap.xml`. Gotowe HTML są serwowane statycznie; React przyłącza obsługę interakcji przez hydratację. Produkcja nie wymaga serwera Node.js. Strona błędu ma `noindex` i jest serwowana z HTTP 404.
+Każda publiczna trasa ma unikalny tytuł, opis, canonical, Open Graph i logiczny nagłówek H1. Build renderuje pełną treść, nawigację i stopkę z tych samych komponentów React, które działają w przeglądarce. Metadane pochodzą z komponentu `Seo`, a jedna mapa `src/app/i18n.tsx` definiuje trasy, odpowiedniki językowe i generowaną sitemapę. Gotowe HTML są serwowane statycznie; React przyłącza obsługę interakcji przez hydratację. Produkcja nie wymaga serwera Node.js. Strona błędu ma `noindex` i jest serwowana z HTTP 404.
 
 Bundle używany tylko podczas generowania HTML trafia do ignorowanego katalogu `.prerender/`, poza publikowanym `dist/`. Build nie pobiera zewnętrznych usług ani nie wykonuje efektów formularza kontaktowego.
 
@@ -101,7 +124,7 @@ Deployer nie dotyka `/etc/`, więc sekrety w `/etc/lemanczyk-it/contact-mailer.e
 
 Po przełączeniu symlinka deployer sam sprawdza stronę: pobiera każdy adres kanoniczny zadeklarowany w `sitemap.xml` zbudowanego wydania i wymaga `200`. Jeśli którykolwiek nie odpowiada, symlink wraca na poprzednie wydanie, nginx i PHP-FPM są przeładowane, a wdrożenie kończy się błędem. Zielony workflow nie jest dowodem, że strona się otwiera — dowodem jest ten test.
 
-Adresy kanoniczne nie mają końcowego ukośnika (`/o-mnie`, nie `/o-mnie/`). Wersja z ukośnikiem odpowiada przekierowaniem na kanoniczną i **to jest poprawne zachowanie**, a nie awaria.
+Adresy kanoniczne podstron nie mają końcowego ukośnika (`/o-mnie`, nie `/o-mnie/`). Korzenie językowe `/en/` i `/de/` zachowują ukośnik. Wersja z ukośnikiem odpowiada przekierowaniem na kanoniczną i **to jest poprawne zachowanie**, a nie awaria.
 
 Retencja jest automatyczna: wrapper zawsze wdraża z `--keep 10`, więc katalog wydań utrzymuje dziesięć najnowszych. Wydanie aktualnie serwowane oraz to, z którego właśnie schodzimy, nigdy nie są usuwane — cel natychmiastowego rollbacku zawsze przetrwa. Ręcznie limit ustawia się flagą, a `--keep 0` wyłącza retencję zupełnie.
 

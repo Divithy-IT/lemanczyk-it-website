@@ -1,28 +1,32 @@
 import { copyFile, mkdir, readFile, writeFile } from "node:fs/promises";
 import path from "node:path";
-import { render } from "../.prerender/entry-server.js";
+import { render, localizedPaths, localeCodes } from "../.prerender/entry-server.js";
 
-// The sitemap lists public routes; page components own their content and metadata.
-const sitemap = await readFile("sitemap.xml", "utf8");
-const routes = [...sitemap.matchAll(/<loc>(.*?)<\/loc>/g)].map(([, url]) => {
-  const parsed = new URL(url);
-  if (parsed.origin !== "https://lemanczyk-it.pl" || parsed.search || parsed.hash) {
-    throw new Error(`Unexpected sitemap URL: ${url}`);
-  }
-  return parsed.pathname;
-});
-if (!routes.includes("/") || new Set(routes).size !== routes.length) throw new Error("Invalid sitemap routes");
+// A single route map drives routing, language links, sitemap and prerendering.
+const routes = Object.values(localizedPaths).flat();
+const sitemap = `<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+${routes.map(route => `  <url><loc>https://lemanczyk-it.pl${route}</loc><lastmod>2026-12-14</lastmod></url>`).join("\n")}
+</urlset>
+`;
+await writeFile("sitemap.xml", sitemap);
 
 const escapeHtml = value => value.replace(/[&<>"']/g, character => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[character]);
 const template = await readFile("dist/index.html", "utf8");
-for (const route of [...routes, "/404"]) {
+for (const route of [...routes, "/404", "/en/404", "/de/404"]) {
   const { markup, metadata } = render(route);
   if (metadata.path !== route) throw new Error(`No matching page for ${route}`);
   const canonical = `https://lemanczyk-it.pl${route}`;
   const title = escapeHtml(metadata.title);
   const description = escapeHtml(metadata.description);
   const schema = metadata.schema ? JSON.stringify(metadata.schema).replace(/</g, "\\u003c") : "null";
+  const alternates = metadata.alternates.map(item => `<link rel="alternate" hreflang="${item.language}" href="${item.href}" />`).join("\n    ");
+  const suffix = metadata.language === "pl" ? "" : `-${metadata.language}`;
   const html = template
+    .replace('<html lang="pl">', `<html lang="${metadata.language}">`)
+    .replace(/<meta property="og:locale" content=".*?"/, `<meta property="og:locale" content="${localeCodes[metadata.language]}"`)
+    .replace('https://lemanczyk-it.pl/og-image.svg', `https://lemanczyk-it.pl/og-image${suffix}.svg`)
+    .replace("</head>", `${alternates}\n  </head>`)
     .replace(/<title>.*?<\/title>/s, () => `<title>${title}</title>`)
     .replace(/<meta name="description" content=".*?"/s, () => `<meta name="description" content="${description}"`)
     .replace(/<meta name="robots" content=".*?"/s, () => `<meta name="robots" content="${escapeHtml(metadata.robots)}"`)

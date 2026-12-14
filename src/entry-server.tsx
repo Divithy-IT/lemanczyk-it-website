@@ -13,3 +13,5 @@ export function render(location: string) {
   if (!metadata.current) throw new Error(`Missing SEO metadata for ${location}`);
   return { markup, metadata: metadata.current };
 }
+
+export { localizedPaths, languages, localeCodes } from "./app/i18n";

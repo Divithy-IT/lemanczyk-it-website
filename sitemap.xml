@@ -1,11 +1,27 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://lemanczyk-it.pl/</loc><lastmod>2026-10-13</lastmod></url>
-  <url><loc>https://lemanczyk-it.pl/o-mnie</loc><lastmod>2026-10-13</lastmod></url>
-  <url><loc>https://lemanczyk-it.pl/uslugi</loc><lastmod>2026-10-13</lastmod></url>
-  <url><loc>https://lemanczyk-it.pl/portfolio</loc><lastmod>2026-10-13</lastmod></url>
-  <url><loc>https://lemanczyk-it.pl/technologie</loc><lastmod>2026-10-13</lastmod></url>
-  <url><loc>https://lemanczyk-it.pl/kontakt</loc><lastmod>2026-10-13</lastmod></url>
-  <url><loc>https://lemanczyk-it.pl/polityka-prywatnosci</loc><lastmod>2026-10-13</lastmod></url>
-  <url><loc>https://lemanczyk-it.pl/dane-firmy</loc><lastmod>2026-10-13</lastmod></url>
+  <url><loc>https://lemanczyk-it.pl/</loc><lastmod>2026-12-14</lastmod></url>
+  <url><loc>https://lemanczyk-it.pl/en/</loc><lastmod>2026-12-14</lastmod></url>
+  <url><loc>https://lemanczyk-it.pl/de/</loc><lastmod>2026-12-14</lastmod></url>
+  <url><loc>https://lemanczyk-it.pl/o-mnie</loc><lastmod>2026-12-14</lastmod></url>
+  <url><loc>https://lemanczyk-it.pl/en/about</loc><lastmod>2026-12-14</lastmod></url>
+  <url><loc>https://lemanczyk-it.pl/de/ueber-mich</loc><lastmod>2026-12-14</lastmod></url>
+  <url><loc>https://lemanczyk-it.pl/uslugi</loc><lastmod>2026-12-14</lastmod></url>
+  <url><loc>https://lemanczyk-it.pl/en/services</loc><lastmod>2026-12-14</lastmod></url>
+  <url><loc>https://lemanczyk-it.pl/de/leistungen</loc><lastmod>2026-12-14</lastmod></url>
+  <url><loc>https://lemanczyk-it.pl/portfolio</loc><lastmod>2026-12-14</lastmod></url>
+  <url><loc>https://lemanczyk-it.pl/en/portfolio</loc><lastmod>2026-12-14</lastmod></url>
+  <url><loc>https://lemanczyk-it.pl/de/portfolio</loc><lastmod>2026-12-14</lastmod></url>
+  <url><loc>https://lemanczyk-it.pl/technologie</loc><lastmod>2026-12-14</lastmod></url>
+  <url><loc>https://lemanczyk-it.pl/en/technologies</loc><lastmod>2026-12-14</lastmod></url>
+  <url><loc>https://lemanczyk-it.pl/de/technologien</loc><lastmod>2026-12-14</lastmod></url>
+  <url><loc>https://lemanczyk-it.pl/kontakt</loc><lastmod>2026-12-14</lastmod></url>
+  <url><loc>https://lemanczyk-it.pl/en/contact</loc><lastmod>2026-12-14</lastmod></url>
+  <url><loc>https://lemanczyk-it.pl/de/kontakt</loc><lastmod>2026-12-14</lastmod></url>
+  <url><loc>https://lemanczyk-it.pl/polityka-prywatnosci</loc><lastmod>2026-12-14</lastmod></url>
+  <url><loc>https://lemanczyk-it.pl/en/privacy-policy</loc><lastmod>2026-12-14</lastmod></url>
+  <url><loc>https://lemanczyk-it.pl/de/datenschutz</loc><lastmod>2026-12-14</lastmod></url>
+  <url><loc>https://lemanczyk-it.pl/dane-firmy</loc><lastmod>2026-12-14</lastmod></url>
+  <url><loc>https://lemanczyk-it.pl/en/company-details</loc><lastmod>2026-12-14</lastmod></url>
+  <url><loc>https://lemanczyk-it.pl/de/unternehmensangaben</loc><lastmod>2026-12-14</lastmod></url>
 </urlset>

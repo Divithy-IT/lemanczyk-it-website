@@ -18,3 +18,9 @@ index.nginx-debian.html
 /assets/profile-*
 /assets/index-*
 /dane-firmy/
+
+# Generated from local SVG source for both dev and production.
+/public/hero-system-*-en.svg
+/public/hero-system-*-de.svg
+/public/og-image-en.svg
+/public/og-image-de.svg

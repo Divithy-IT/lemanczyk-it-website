@@ -4,8 +4,8 @@
   "version": "0.0.1",
   "type": "module",
   "scripts": {
-    "build": "cp index.source.html index.html && vite build && vite build --ssr src/entry-server.tsx --outDir .prerender && node scripts/generate-static-pages.mjs",
-    "dev": "cp index.source.html index.html && vite",
+    "build": "node scripts/generate-localized-artwork.mjs && cp index.source.html index.html && vite build && vite build --ssr src/entry-server.tsx --outDir .prerender && node scripts/generate-static-pages.mjs",
+    "dev": "node scripts/generate-localized-artwork.mjs && cp index.source.html index.html && vite",
     "prod": "npm run build",
     "test:ui": "playwright test",
     "test:production": "PLAYWRIGHT_PRODUCTION=1 playwright test",
