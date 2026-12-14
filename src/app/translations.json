@@ -223,25 +223,9 @@
     "An interior design studio needs a website to showcase its work and a dashboard to manage its portfolio independently.",
     "Ein Innenarchitekturbüro benötigt eine Website zur Präsentation seiner Arbeiten und eine Oberfläche zur selbstständigen Portfolioverwaltung."
   ],
-  "Rozwijam nowy serwis w Laravelu z panelem Filament. Powstał już responsywny interfejs PL/EN, moduł realizacji, galerie oraz edytowalne zajawki portfolio na stronie głównej.": [
-    "I am developing a new Laravel website with a Filament admin panel. A responsive Polish/English interface, project module, galleries and editable homepage portfolio previews are already implemented.",
-    "Ich entwickle einen neuen Laravel-Auftritt mit Filament-Administration. Eine responsive polnisch-englische Oberfläche, ein Projektmodul, Galerien und bearbeitbare Portfolio-Vorschauen auf der Startseite sind bereits umgesetzt."
-  ],
-  "Implementacja interfejsu według materiałów pracowni, modele danych, uprawnienia panelu, edycja i kolejność realizacji, publikacja wersji językowych oraz przetwarzanie zdjęć w kolejce.": [
-    "Interface implementation based on the studio's materials, data models, panel permissions, project editing and ordering, language-version publishing and queued image processing.",
-    "Umsetzung der Oberfläche nach den Materialien des Büros, Datenmodelle, Zugriffsrechte, Bearbeitung und Sortierung der Projekte, Veröffentlichung von Sprachversionen und Bildverarbeitung über Warteschlangen."
-  ],
   "kolejki zadań": [
     "job queues",
     "Aufgabenwarteschlangen"
-  ],
-  "W wersji rozwijanej lokalnie działa zarządzanie portfolio, galeriami i miniaturami oraz optymalizacja zdjęć. Kolejne etapy obejmują pozostałe treści i przygotowanie wdrożenia.": [
-    "The local development version supports portfolio, gallery and thumbnail management and image optimisation. Further stages cover the remaining content and deployment preparation.",
-    "Die lokale Entwicklungsversion unterstützt die Verwaltung von Portfolio, Galerien und Vorschaubildern sowie die Bildoptimierung. Weitere Schritte umfassen die übrigen Inhalte und die Vorbereitung des Deployments."
-  ],
-  "Nowa wersja serwisu jest w trakcie realizacji; opis dotyczy już wykonanego zakresu prac.": [
-    "The new website is still in development; this description covers work already completed.",
-    "Die neue Website befindet sich in Entwicklung; die Beschreibung bezieht sich auf bereits umgesetzte Arbeiten."
   ],
   "Automatyzacja tworzenia i publikacji filmów": [
     "Video production and publishing automation",
@@ -262,14 +246,6 @@
   "Projekt przepływu od plików źródłowych do publikacji, skrypty Python, przetwarzanie obrazu i dźwięku, integracja OAuth 2.0, obsługa harmonogramu, błędów i dokumentacja narzędzi.": [
     "Workflow design from source files to publication, Python scripts, image and audio processing, OAuth 2.0 integration, scheduling, error handling and tool documentation.",
     "Konzeption des Ablaufs von Quelldateien bis zur Veröffentlichung, Python-Skripte, Bild- und Tonverarbeitung, OAuth-2.0-Integration, Zeitplanung, Fehlerbehandlung und Dokumentation."
-  ],
-  "Dwa narzędzia łączą przygotowanie materiałów i publikację w uporządkowany proces. Publiczne repozytoria pozwalają sprawdzić kod i sposób uruchomienia.": [
-    "Two tools connect content preparation and publishing in an organised workflow. The public repositories make the code and setup instructions available for review.",
-    "Zwei Werkzeuge verbinden die Medienaufbereitung und Veröffentlichung zu einem strukturierten Ablauf. Die öffentlichen Repositories ermöglichen Einblick in Code und Einrichtung."
-  ],
-  "Na GitHubie udostępniam wybrane narzędzia i dokumentację; pełne środowisko robocze kanału pozostaje prywatne.": [
-    "I share selected tools and documentation on GitHub; the channel's full working environment remains private.",
-    "Auf GitHub veröffentliche ich ausgewählte Werkzeuge und Dokumentation; die vollständige Arbeitsumgebung des Kanals bleibt privat."
   ],
   "Kod Highlight Lab": [
     "Highlight Lab source",
@@ -374,18 +350,6 @@
   "Strona ma czytelnie przedstawiać doświadczenie, projekty i możliwość dodatkowej współpracy programistycznej.": [
     "The website clearly presents my experience, projects and availability for additional development work.",
     "Die Website stellt meine Erfahrung, Projekte und Verfügbarkeit für zusätzliche Entwicklungsaufträge übersichtlich dar."
-  ],
-  "Serwis React i TypeScript z pełnym HTML generowanym podczas buildu, osobnymi podstronami, portfolio oraz formularzem kontaktowym w PHP.": [
-    "A React and TypeScript website with full HTML generated at build time, separate pages, a portfolio and a PHP contact form.",
-    "Eine React- und TypeScript-Website mit vollständigem HTML aus dem Build, separaten Unterseiten, Portfolio und PHP-Kontaktformular."
-  ],
-  "Treść i interfejs, generowanie HTML i hydratacja React, metadane SEO, zabezpieczenia formularza, testy oraz automatyczne wdrożenia na własnym VPS.": [
-    "Content and interface, HTML generation and React hydration, SEO metadata, contact-form security, tests and automated deployments on my VPS.",
-    "Inhalte und Oberfläche, HTML-Generierung und React-Hydration, SEO-Metadaten, Formularsicherheit, Tests und automatisierte Deployments auf meinem VPS."
-  ],
-  "Treść i nawigacja są dostępne również bez JavaScriptu. CI sprawdza stronę i formularz, a wdrożenia korzystają z osobnych wydań umożliwiających powrót do poprzedniej wersji.": [
-    "Content and navigation are available without JavaScript. CI checks the website and form, while separate deployment releases allow a return to the previous version.",
-    "Inhalte und Navigation sind auch ohne JavaScript verfügbar. CI prüft Website und Formular; separate Deployment-Versionen ermöglichen die Rückkehr zur vorherigen Version."
   ],
   "Programista Full Stack Bydgoszcz | Michał Lemanczyk": [
     "Full Stack Developer in Poland · B2B | Michał Lemanczyk",
@@ -1354,5 +1318,45 @@
   "REST i HTTP/JSON": [
     "REST and HTTP/JSON",
     "REST und HTTP/JSON"
+  ],
+  "Rozwijam nowy serwis w Laravelu i Filamencie. Gotowe są podstrony PL/EN na desktop i mobile, CMS portfolio i galerii oraz edycja sekcji HERO, Oferty, O nas, opinii, Kontaktu, menu i stopki.": [
+    "I am developing a new Laravel and Filament website. Polish/English desktop and mobile pages, a portfolio and gallery CMS, and editing for the hero, services, about, testimonials, contact, menu and footer sections are implemented.",
+    "Ich entwickle einen neuen Auftritt mit Laravel und Filament. Polnisch-englische Unterseiten für Desktop und Mobilgeräte, ein Portfolio- und Galerie-CMS sowie die Bearbeitung von Hero, Leistungen, Über uns, Bewertungen, Kontakt, Menü und Fußzeile sind umgesetzt."
+  ],
+  "Interfejs i modele danych, uprawnienia CMS, zarządzanie treścią i realizacjami PL/EN, galerie, przetwarzanie zdjęć w kolejce, formularz z zapisem zgłoszeń oraz automatyczne wdrożenia chronionego podglądu.": [
+    "Interface and data models, CMS permissions, Polish/English content and project management, galleries, queued image processing, a form that records enquiries and automated deployment of the protected preview.",
+    "Oberfläche und Datenmodelle, CMS-Berechtigungen, polnisch-englische Inhalts- und Projektverwaltung, Galerien, Bildverarbeitung über Warteschlangen, ein Formular mit Speicherung der Anfragen und automatisierte Bereitstellung der geschützten Vorschau."
+  ],
+  "Działa chroniony podgląd na VPS oraz edycja treści, portfolio, galerii i miniatur. Testy obejmują SQLite i MySQL. Trwają przygotowania docelowego wdrożenia i migracji domeny.": [
+    "A protected VPS preview and editing of content, portfolio, galleries and thumbnails are available. Tests cover SQLite and MySQL. Preparation for the final deployment and domain migration is ongoing.",
+    "Eine geschützte Vorschau auf einem VPS sowie die Bearbeitung von Inhalten, Portfolio, Galerien und Vorschaubildern sind verfügbar. Die Tests umfassen SQLite und MySQL. Das endgültige Deployment und die Domainmigration werden vorbereitet."
+  ],
+  "Projekt w trakcie realizacji; nowa wersja nie zastąpiła jeszcze publicznej witryny klienta. Chroniony podgląd i kod pozostają niepubliczne.": [
+    "Work is ongoing; the new version has not yet replaced the client's public website. The protected preview and source code remain private.",
+    "Das Projekt befindet sich in Entwicklung; die neue Version hat den öffentlichen Kundenauftritt noch nicht ersetzt. Die geschützte Vorschau und der Quellcode bleiben privat."
+  ],
+  "Dwa publiczne narzędzia łączą przygotowanie materiałów i publikację w uporządkowany proces. Osobny wariant CLI z integracją agenta AI jest w fazie beta, przed pilotażem.": [
+    "Two public tools connect content preparation and publishing in an organised workflow. A separate CLI version with AI-agent integration is in beta, before pilot use.",
+    "Zwei öffentliche Werkzeuge verbinden die Medienaufbereitung und Veröffentlichung zu einem strukturierten Ablauf. Eine separate CLI-Version mit KI-Agenten-Integration befindet sich in der Betaphase vor dem Pilotbetrieb."
+  ],
+  "Na GitHubie udostępniam wybrane narzędzia i dokumentację; pełne środowisko robocze kanału oraz wariant beta pozostają prywatne.": [
+    "I share selected tools and documentation on GitHub; the channel's full working environment and the beta version remain private.",
+    "Auf GitHub veröffentliche ich ausgewählte Werkzeuge und Dokumentation; die vollständige Arbeitsumgebung des Kanals und die Betaversion bleiben privat."
+  ],
+  "Serwis React i TypeScript z pełnym HTML generowanym podczas buildu, wersjami PL/EN/DE, osobnymi podstronami, portfolio oraz formularzem kontaktowym w PHP.": [
+    "A React and TypeScript website with full HTML generated at build time, Polish, English and German versions, separate pages, a portfolio and a PHP contact form.",
+    "Eine React- und TypeScript-Website mit vollständigem HTML aus dem Build, polnischen, englischen und deutschen Sprachversionen, separaten Unterseiten, Portfolio und PHP-Kontaktformular."
+  ],
+  "Treść i interfejs, generowanie HTML i hydratacja React, lokalizacja tras i treści PL/EN/DE, metadane SEO i hreflang, zabezpieczenia formularza, testy oraz automatyczne wdrożenia na własnym VPS.": [
+    "Content and interface, HTML generation and React hydration, Polish/English/German routes and content, SEO metadata and hreflang, contact-form security, tests and automated deployments on my VPS.",
+    "Inhalte und Oberfläche, HTML-Generierung und React-Hydration, polnische, englische und deutsche Routen und Inhalte, SEO-Metadaten und hreflang, Formularsicherheit, Tests und automatisierte Deployments auf meinem VPS."
+  ],
+  "Treść i nawigacja w trzech językach są dostępne również bez JavaScriptu. CI sprawdza stronę i formularz, a osobne wydania umożliwiają powrót do poprzedniej wersji.": [
+    "Content and navigation in three languages are available without JavaScript. CI checks the website and form, while separate releases allow a return to the previous version.",
+    "Inhalte und Navigation in drei Sprachen sind auch ohne JavaScript verfügbar. CI prüft Website und Formular; separate Versionen ermöglichen die Rückkehr zur vorherigen Version."
+  ],
+  "wielojęzyczna edycja podstron, menu i stopki": [
+    "multilingual editing of pages, menus and footers",
+    "Mehrsprachige Bearbeitung von Unterseiten, Menüs und Fußzeilen"
   ]
 }
